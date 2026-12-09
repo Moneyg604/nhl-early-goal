@@ -39445,6 +39445,78 @@
        "hit": 0
       }
      }
+    },
+    "2026020495": {
+     "game_id": 2026020495,
+     "matchup": "SEA @ SJS",
+     "tier": "A",
+     "final": "SEA 4 @ SJS 5 (OT)",
+     "first_goal_min": 4.05,
+     "p1_score": "3-1",
+     "home": "SJS",
+     "away": "SEA",
+     "home_score": 5,
+     "away_score": 4,
+     "ended_in": "OT",
+     "p1_home": 1,
+     "p1_away": 3,
+     "markets": {
+      "u05_first5": {
+       "p": 0.6635,
+       "hit": 0
+      },
+      "u05_first10": {
+       "p": 0.4188,
+       "hit": 0
+      },
+      "p1_minus05": {
+       "pick": "SEA",
+       "p": 0.3466,
+       "hit": 1
+      },
+      "p1_plus05": {
+       "pick": "SEA",
+       "p": 0.6756,
+       "hit": 1
+      },
+      "p1_ml": {
+       "pick": "SEA",
+       "p": 0.3466,
+       "hit": 1
+      },
+      "fg_ml": {
+       "pick": "SEA",
+       "p": 0.5204,
+       "hit": 0
+      },
+      "fg_spread": {
+       "pick": "SEA",
+       "p": 0.3209,
+       "hit": 0
+      },
+      "fg_over55": {
+       "p": 0.5831,
+       "hit": 1
+      },
+      "fg_over45": {
+       "p": 0.7883,
+       "hit": 1
+      },
+      "home_over15": {
+       "pick": "SJS",
+       "p": 0.8034,
+       "hit": 1
+      },
+      "away_over15": {
+       "pick": "SEA",
+       "p": 0.8227,
+       "hit": 1
+      },
+      "p1_under25": {
+       "p": 0.723,
+       "hit": 0
+      }
+     }
     }
    },
    "top": {
@@ -39596,6 +39668,12 @@
       "hit": 1
      },
      {
+      "matchup": "SEA @ SJS",
+      "pick": null,
+      "p": 0.7883,
+      "hit": 1
+     },
+     {
       "matchup": "EDM @ MIN",
       "pick": null,
       "p": 0.7865,
@@ -39654,86 +39732,91 @@
    "games": {},
    "top": {},
    "n_published": 11
+  },
+  "2026-12-11": {
+   "games": {},
+   "top": {},
+   "n_published": 4
   }
  },
  "pending": [
-  "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "summary": {
   "markets": {
    "u05_first5": {
-    "n": 405,
-    "hit_rate": 0.6469,
-    "mean_pred": 0.6739,
-    "brier": 0.2293
+    "n": 406,
+    "hit_rate": 0.6453,
+    "mean_pred": 0.6738,
+    "brier": 0.2298
    },
    "u05_first10": {
-    "n": 405,
-    "hit_rate": 0.3877,
+    "n": 406,
+    "hit_rate": 0.3867,
     "mean_pred": 0.4332,
-    "brier": 0.2392
+    "brier": 0.239
    },
    "p1_minus05": {
-    "n": 405,
-    "hit_rate": 0.3605,
+    "n": 406,
+    "hit_rate": 0.3621,
     "mean_pred": 0.3615,
-    "brier": 0.2276
+    "brier": 0.2281
    },
    "p1_plus05": {
-    "n": 405,
-    "hit_rate": 0.7111,
-    "mean_pred": 0.6945,
-    "brier": 0.2038
+    "n": 406,
+    "hit_rate": 0.7118,
+    "mean_pred": 0.6944,
+    "brier": 0.2036
    },
    "p1_ml": {
-    "n": 405,
-    "hit_rate": 0.3605,
+    "n": 406,
+    "hit_rate": 0.3621,
     "mean_pred": 0.3615,
-    "brier": 0.2276
+    "brier": 0.2281
    },
    "fg_ml": {
-    "n": 405,
-    "hit_rate": 0.5877,
-    "mean_pred": 0.5567,
+    "n": 406,
+    "hit_rate": 0.5862,
+    "mean_pred": 0.5566,
     "brier": 0.2389
    },
    "fg_spread": {
-    "n": 405,
-    "hit_rate": 0.3383,
-    "mean_pred": 0.3495,
-    "brier": 0.2182
+    "n": 406,
+    "hit_rate": 0.3374,
+    "mean_pred": 0.3494,
+    "brier": 0.2179
    },
    "fg_over55": {
-    "n": 405,
-    "hit_rate": 0.6049,
-    "mean_pred": 0.5554,
-    "brier": 0.2391
+    "n": 406,
+    "hit_rate": 0.6059,
+    "mean_pred": 0.5555,
+    "brier": 0.239
    },
    "fg_over45": {
-    "n": 389,
-    "hit_rate": 0.8046,
+    "n": 390,
+    "hit_rate": 0.8051,
     "mean_pred": 0.7675,
-    "brier": 0.1573
+    "brier": 0.157
    },
    "home_over15": {
-    "n": 389,
-    "hit_rate": 0.8303,
+    "n": 390,
+    "hit_rate": 0.8308,
     "mean_pred": 0.8169,
-    "brier": 0.1384
+    "brier": 0.1381
    },
    "away_over15": {
-    "n": 389,
-    "hit_rate": 0.8303,
-    "mean_pred": 0.7801,
-    "brier": 0.1403
+    "n": 390,
+    "hit_rate": 0.8308,
+    "mean_pred": 0.7802,
+    "brier": 0.14
    },
    "p1_under25": {
-    "n": 389,
-    "hit_rate": 0.7326,
+    "n": 390,
+    "hit_rate": 0.7308,
     "mean_pred": 0.7419,
-    "brier": 0.1957
+    "brier": 0.1965
    }
   },
   "top3": {
@@ -39773,8 +39856,8 @@
     "mean_pred": 0.3824
    },
    "fg_over45": {
-    "n": 151,
-    "hit_rate": 0.8411,
+    "n": 152,
+    "hit_rate": 0.8421,
     "mean_pred": 0.7845
    },
    "p1_under25": {
@@ -39794,6 +39877,6 @@
    "mean_pred": 0.686
   },
   "days_scored": 55,
-  "games_scored": 405
+  "games_scored": 406
  }
 }
