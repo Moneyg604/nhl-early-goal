@@ -1,11 +1,11 @@
 {
  "date": "2026-12-11",
- "generated_utc": "2026-12-10 22:35 UTC",
+ "generated_utc": "2026-12-11 07:04 UTC",
  "model_version": "0.5.0",
  "meta": {
   "sims": 100000,
   "model_version": "0.5.0",
-  "data_through": "2026-12-09",
+  "data_through": "2026-12-10",
   "validation": {
    "n": 1312,
    "first5": {
@@ -775,168 +775,168 @@
   "scorecard": {
    "markets": {
     "u05_first5": {
-     "n": 409,
-     "hit_rate": 0.643,
-     "mean_pred": 0.6738,
-     "brier": 0.2306
+     "n": 420,
+     "hit_rate": 0.6429,
+     "mean_pred": 0.6737,
+     "brier": 0.2305
     },
     "u05_first10": {
-     "n": 409,
-     "hit_rate": 0.3863,
-     "mean_pred": 0.4332,
-     "brier": 0.239
+     "n": 420,
+     "hit_rate": 0.3857,
+     "mean_pred": 0.433,
+     "brier": 0.2388
     },
     "p1_minus05": {
-     "n": 409,
-     "hit_rate": 0.3643,
-     "mean_pred": 0.3618,
-     "brier": 0.2287
+     "n": 420,
+     "hit_rate": 0.3595,
+     "mean_pred": 0.3617,
+     "brier": 0.2275
     },
     "p1_plus05": {
-     "n": 409,
-     "hit_rate": 0.7139,
-     "mean_pred": 0.6946,
-     "brier": 0.2026
+     "n": 420,
+     "hit_rate": 0.7095,
+     "mean_pred": 0.6945,
+     "brier": 0.2044
     },
     "p1_ml": {
-     "n": 409,
-     "hit_rate": 0.3643,
-     "mean_pred": 0.3618,
-     "brier": 0.2287
+     "n": 420,
+     "hit_rate": 0.3595,
+     "mean_pred": 0.3617,
+     "brier": 0.2275
     },
     "fg_ml": {
-     "n": 409,
-     "hit_rate": 0.5892,
-     "mean_pred": 0.5571,
-     "brier": 0.2383
+     "n": 420,
+     "hit_rate": 0.5881,
+     "mean_pred": 0.5569,
+     "brier": 0.2385
     },
     "fg_spread": {
-     "n": 409,
-     "hit_rate": 0.3423,
-     "mean_pred": 0.3499,
-     "brier": 0.2189
+     "n": 420,
+     "hit_rate": 0.3476,
+     "mean_pred": 0.3497,
+     "brier": 0.2208
     },
     "fg_over55": {
-     "n": 409,
-     "hit_rate": 0.6064,
-     "mean_pred": 0.5555,
-     "brier": 0.2391
+     "n": 420,
+     "hit_rate": 0.6071,
+     "mean_pred": 0.5557,
+     "brier": 0.2392
     },
     "fg_over45": {
-     "n": 393,
-     "hit_rate": 0.8041,
-     "mean_pred": 0.7675,
-     "brier": 0.1577
+     "n": 404,
+     "hit_rate": 0.802,
+     "mean_pred": 0.7677,
+     "brier": 0.1592
     },
     "home_over15": {
-     "n": 393,
-     "hit_rate": 0.8321,
-     "mean_pred": 0.8171,
-     "brier": 0.1372
+     "n": 404,
+     "hit_rate": 0.8292,
+     "mean_pred": 0.8172,
+     "brier": 0.1392
     },
     "away_over15": {
-     "n": 393,
-     "hit_rate": 0.827,
-     "mean_pred": 0.7799,
-     "brier": 0.142
+     "n": 404,
+     "hit_rate": 0.8267,
+     "mean_pred": 0.7801,
+     "brier": 0.1422
     },
     "p1_under25": {
-     "n": 393,
-     "hit_rate": 0.7277,
-     "mean_pred": 0.7419,
-     "brier": 0.1981
+     "n": 404,
+     "hit_rate": 0.7252,
+     "mean_pred": 0.7417,
+     "brier": 0.1994
     }
    },
    "top3": {
     "u05_first5": {
-     "n": 158,
-     "hit_rate": 0.6519,
+     "n": 161,
+     "hit_rate": 0.6584,
      "mean_pred": 0.6811
     },
     "u05_first10": {
-     "n": 158,
-     "hit_rate": 0.4241,
-     "mean_pred": 0.4432
+     "n": 161,
+     "hit_rate": 0.4286,
+     "mean_pred": 0.4431
     },
     "p1_plus05": {
-     "n": 158,
-     "hit_rate": 0.7595,
+     "n": 161,
+     "hit_rate": 0.7453,
      "mean_pred": 0.711
     },
     "p1_minus05": {
-     "n": 158,
-     "hit_rate": 0.4304,
-     "mean_pred": 0.3808
+     "n": 161,
+     "hit_rate": 0.4224,
+     "mean_pred": 0.3807
     },
     "p1_ml": {
-     "n": 158,
-     "hit_rate": 0.4304,
-     "mean_pred": 0.3808
+     "n": 161,
+     "hit_rate": 0.4224,
+     "mean_pred": 0.3807
     },
     "fg_ml": {
-     "n": 158,
-     "hit_rate": 0.6203,
-     "mean_pred": 0.5932
+     "n": 161,
+     "hit_rate": 0.6149,
+     "mean_pred": 0.5931
     },
     "fg_spread": {
-     "n": 158,
-     "hit_rate": 0.4304,
-     "mean_pred": 0.3828
+     "n": 161,
+     "hit_rate": 0.4286,
+     "mean_pred": 0.3827
     },
     "fg_over45": {
-     "n": 155,
-     "hit_rate": 0.8387,
-     "mean_pred": 0.7842
+     "n": 158,
+     "hit_rate": 0.8291,
+     "mean_pred": 0.7845
     },
     "p1_under25": {
-     "n": 155,
-     "hit_rate": 0.7548,
+     "n": 158,
+     "hit_rate": 0.7532,
      "mean_pred": 0.754
     },
     "team_over15": {
-     "n": 164,
-     "hit_rate": 0.9024,
-     "mean_pred": 0.8418
+     "n": 167,
+     "hit_rate": 0.8922,
+     "mean_pred": 0.8419
     }
    },
    "pick_of_day": {
-    "n": 56,
-    "hit_rate": 0.6429,
+    "n": 57,
+    "hit_rate": 0.6491,
     "mean_pred": 0.686
    },
-   "days_scored": 56,
-   "games_scored": 409
+   "days_scored": 57,
+   "games_scored": 420
   },
-  "current_season_games": 498,
+  "current_season_games": 509,
   "prior_season_games": 2624,
-  "slate_offset_days": 1,
-  "built_for": "2026-12-10",
+  "slate_offset_days": 0,
+  "built_for": "2026-12-11",
   "goalie_source": "dailyfaceoff + usage heuristic for the rest",
   "dfo_teams": 8
  },
  "league": {
-  "games_in_profile": 3122,
-  "current_season_games": 498,
+  "games_in_profile": 3133,
+  "current_season_games": 509,
   "prior_season_games": 2624,
-  "p_no_goal_5_observed": 0.6642,
-  "p_no_goal_10_observed": 0.4162,
-  "goals_per_team_game_first10": 0.428,
-  "p1_goals_per_team_game": 0.893,
-  "home_mult": 1.0633,
+  "p_no_goal_5_observed": 0.6639,
+  "p_no_goal_10_observed": 0.4158,
+  "goals_per_team_game_first10": 0.427,
+  "p1_goals_per_team_game": 0.895,
+  "home_mult": 1.0623,
   "league_sv": 0.8951,
   "context_effects": {
    "b2b_off": 0.9225,
-   "b2b_def": 1.0325,
-   "long_travel_def": 0.9954,
-   "tz_shift_def": 1.0174,
+   "b2b_def": 1.0324,
+   "long_travel_def": 0.9951,
+   "tz_shift_def": 1.0176,
    "three_in_four_def": 1.0138,
-   "mutual_fatigue_early": 0.9422
+   "mutual_fatigue_early": 0.9426
   },
   "context_samples": {
    "b2b_off": 957,
    "b2b_def": 957,
-   "long_travel_def": 1172,
-   "tz_shift_def": 577,
+   "long_travel_def": 1177,
+   "tz_shift_def": 578,
    "three_in_four_def": 1175,
    "mutual_fatigue_early": 271
   }
@@ -944,13 +944,13 @@
  "pick_of_day": {
   "matchup": "CGY @ PHI",
   "market": "Under 0.5 goals, first 5:00",
-  "p": 0.6857,
-  "fair": 1.458,
+  "p": 0.6895,
+  "fair": 1.45,
   "tier": "B",
   "game_id": 2026020511,
   "runner_up": {
    "matchup": "NYR @ DET",
-   "p": 0.6841,
+   "p": 0.6815,
    "tier": "B"
   }
  },
@@ -959,21 +959,21 @@
    {
     "matchup": "CGY @ PHI",
     "pick": null,
-    "p": 0.6857,
+    "p": 0.6895,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "NYR @ DET",
     "pick": null,
-    "p": 0.6841,
+    "p": 0.6815,
     "tier": "B",
     "game_id": 2026020510
    },
    {
     "matchup": "LAK @ SJS",
     "pick": null,
-    "p": 0.6737,
+    "p": 0.674,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -982,21 +982,21 @@
    {
     "matchup": "CGY @ PHI",
     "pick": null,
-    "p": 0.4501,
+    "p": 0.4544,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "NYR @ DET",
     "pick": null,
-    "p": 0.4455,
+    "p": 0.4437,
     "tier": "B",
     "game_id": 2026020510
    },
    {
     "matchup": "LAK @ SJS",
     "pick": null,
-    "p": 0.4337,
+    "p": 0.4351,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -1005,21 +1005,21 @@
    {
     "matchup": "NYI @ CAR",
     "pick": null,
-    "p": 0.7729,
+    "p": 0.7727,
     "tier": "B",
     "game_id": 2026020512
    },
    {
     "matchup": "LAK @ SJS",
     "pick": null,
-    "p": 0.7605,
+    "p": 0.7622,
     "tier": "B",
     "game_id": 2026020513
    },
    {
     "matchup": "NYR @ DET",
     "pick": null,
-    "p": 0.7429,
+    "p": 0.7461,
     "tier": "B",
     "game_id": 2026020510
    }
@@ -1028,7 +1028,7 @@
    {
     "matchup": "NYI @ CAR",
     "pick": "CAR",
-    "p": 0.8903,
+    "p": 0.8889,
     "tier": "B",
     "game_id": 2026020512,
     "market": "home_over15"
@@ -1036,7 +1036,7 @@
    {
     "matchup": "CGY @ PHI",
     "pick": "PHI",
-    "p": 0.8387,
+    "p": 0.8381,
     "tier": "B",
     "game_id": 2026020511,
     "market": "home_over15"
@@ -1044,7 +1044,7 @@
    {
     "matchup": "LAK @ SJS",
     "pick": "LAK",
-    "p": 0.8146,
+    "p": 0.8147,
     "tier": "B",
     "game_id": 2026020513,
     "market": "away_over15"
@@ -1054,21 +1054,21 @@
    {
     "matchup": "CGY @ PHI",
     "pick": null,
-    "p": 0.7669,
+    "p": 0.7656,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "NYR @ DET",
     "pick": null,
-    "p": 0.757,
+    "p": 0.7556,
     "tier": "B",
     "game_id": 2026020510
    },
    {
     "matchup": "LAK @ SJS",
     "pick": null,
-    "p": 0.7437,
+    "p": 0.7444,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -1077,21 +1077,21 @@
    {
     "matchup": "NYI @ CAR",
     "pick": "CAR",
-    "p": 0.7629,
+    "p": 0.7651,
     "tier": "B",
     "game_id": 2026020512
    },
    {
     "matchup": "CGY @ PHI",
     "pick": "PHI",
-    "p": 0.7252,
+    "p": 0.7259,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "LAK @ SJS",
     "pick": "LAK",
-    "p": 0.6867,
+    "p": 0.6886,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -1100,21 +1100,21 @@
    {
     "matchup": "NYI @ CAR",
     "pick": "CAR",
-    "p": 0.4434,
+    "p": 0.4424,
     "tier": "B",
     "game_id": 2026020512
    },
    {
     "matchup": "CGY @ PHI",
     "pick": "PHI",
-    "p": 0.3831,
+    "p": 0.3836,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "LAK @ SJS",
     "pick": "LAK",
-    "p": 0.3517,
+    "p": 0.3521,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -1123,21 +1123,21 @@
    {
     "matchup": "NYI @ CAR",
     "pick": "CAR",
-    "p": 0.4434,
+    "p": 0.4424,
     "tier": "B",
     "game_id": 2026020512
    },
    {
     "matchup": "CGY @ PHI",
     "pick": "PHI",
-    "p": 0.3831,
+    "p": 0.3836,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "LAK @ SJS",
     "pick": "LAK",
-    "p": 0.3517,
+    "p": 0.3521,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -1146,21 +1146,21 @@
    {
     "matchup": "NYI @ CAR",
     "pick": "CAR",
-    "p": 0.7141,
+    "p": 0.7122,
     "tier": "B",
     "game_id": 2026020512
    },
    {
     "matchup": "CGY @ PHI",
     "pick": "PHI",
-    "p": 0.6336,
+    "p": 0.6338,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "LAK @ SJS",
     "pick": "LAK",
-    "p": 0.5396,
+    "p": 0.5401,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -1169,21 +1169,21 @@
    {
     "matchup": "NYI @ CAR",
     "pick": "CAR",
-    "p": 0.5038,
+    "p": 0.5022,
     "tier": "B",
     "game_id": 2026020512
    },
    {
     "matchup": "CGY @ PHI",
     "pick": "PHI",
-    "p": 0.4104,
+    "p": 0.4105,
     "tier": "B",
     "game_id": 2026020511
    },
    {
     "matchup": "LAK @ SJS",
     "pick": "LAK",
-    "p": 0.332,
+    "p": 0.3322,
     "tier": "B",
     "game_id": 2026020513
    }
@@ -1203,97 +1203,106 @@
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6841,
-     "fair": 1.462
+     "p": 0.6815,
+     "fair": 1.467
     },
     "o05_first5": {
-     "p": 0.3159,
-     "fair": 3.165
+     "p": 0.3185,
+     "fair": 3.14
     },
     "u05_first10": {
-     "p": 0.4455,
-     "fair": 2.245
+     "p": 0.4437,
+     "fair": 2.254
     },
     "o05_first10": {
-     "p": 0.5545,
-     "fair": 1.803
+     "p": 0.5563,
+     "fair": 1.798
     },
     "p1_minus05": {
      "pick": "DET",
-     "p": 0.3412,
-     "fair": 2.93
+     "p": 0.3445,
+     "fair": 2.903
     },
     "p1_plus05": {
      "pick": "DET",
-     "p": 0.6814,
-     "fair": 1.468
+     "p": 0.6863,
+     "fair": 1.457
     },
     "p1_ml": {
      "pick": "DET",
-     "p": 0.3412,
-     "fair": 2.93,
-     "home": 0.3412,
-     "tie": 0.3402,
-     "away": 0.3186
+     "p": 0.3445,
+     "fair": 2.903,
+     "home": 0.3445,
+     "tie": 0.3418,
+     "away": 0.3137
     },
     "fg_ml": {
      "pick": "DET",
-     "p": 0.526,
-     "fair": 1.901,
-     "home": 0.526,
-     "away": 0.474,
-     "home_reg": 0.4362,
-     "away_reg": 0.3855,
-     "reg_tie": 0.1783
+     "p": 0.5315,
+     "fair": 1.881,
+     "book_name": "LowVig.ag",
+     "book": 1.88,
+     "edge": -0.0008,
+     "home": 0.5315,
+     "away": 0.4685,
+     "home_reg": 0.4396,
+     "away_reg": 0.3814,
+     "reg_tie": 0.179
     },
     "fg_spread": {
      "pick": "DET",
      "line": -1.5,
-     "p": 0.3204,
-     "fair": 3.121,
+     "p": 0.3221,
+     "fair": 3.105,
+     "book_name": "LowVig.ag",
+     "book": 3.26,
+     "edge": 0.05,
      "plus_pick": "DET",
-     "plus_p": 0.7264
+     "plus_p": 0.7287
     },
     "fg_total": {
-     "mean": 5.962,
-     "over55": 0.523,
-     "over65": 0.4085
+     "mean": 5.983,
+     "over55": 0.5242,
+     "over65": 0.4105,
+     "book_line": 6.0,
+     "book_over": 1.95,
+     "book_under": 1.93
     },
     "fg_over45": {
-     "p": 0.7429,
-     "fair": 1.346
+     "p": 0.7461,
+     "fair": 1.34
     },
     "home_over15": {
      "pick": "DET",
-     "p": 0.8004,
-     "fair": 1.249
+     "p": 0.8039,
+     "fair": 1.244
     },
     "away_over15": {
      "pick": "NYR",
-     "p": 0.7732,
-     "fair": 1.293
+     "p": 0.7725,
+     "fair": 1.294
     },
     "p1_under25": {
-     "p": 0.757,
-     "fair": 1.321
+     "p": 0.7556,
+     "fair": 1.324
     }
    },
    "analytic": {
-    "u05_first5": 0.6814,
-    "u05_first10": 0.4437
+    "u05_first5": 0.6802,
+    "u05_first10": 0.4422
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6814,
-     "lo": 0.646,
-     "hi": 0.7169,
-     "se_log_hazard": 0.0825
+     "p": 0.6802,
+     "lo": 0.6444,
+     "hi": 0.7161,
+     "se_log_hazard": 0.0832
     },
     "first10": {
-     "p": 0.4437,
-     "lo": 0.3948,
-     "hi": 0.4927,
-     "se_log_hazard": 0.0825
+     "p": 0.4422,
+     "lo": 0.3928,
+     "hi": 0.4916,
+     "se_log_hazard": 0.0832
     }
    },
    "mc_se": {
@@ -1301,32 +1310,32 @@
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.0609,
-    0.067,
-    0.0622,
-    0.0662,
-    0.0596,
-    0.0559,
-    0.051,
-    0.0469,
+    0.0607,
+    0.0682,
+    0.0649,
+    0.0649,
+    0.0599,
+    0.0558,
+    0.0509,
+    0.0475,
     0.044,
-    0.0407
+    0.0396
    ],
    "p1": {
-    "home": 0.3412,
-    "tie": 0.3402,
-    "away": 0.3186,
+    "home": 0.3445,
+    "tie": 0.3418,
+    "away": 0.3137,
     "total_dist": [
-     0.1837,
-     0.309,
-     0.2643,
-     0.243
+     0.1819,
+     0.3088,
+     0.2648,
+     0.2445
     ],
-    "mean_total": 1.7
+    "mean_total": 1.707
    },
    "projected": {
-    "home": 3.07,
-    "away": 2.89,
+    "home": 3.09,
+    "away": 2.9,
     "median": [
      3,
      3
@@ -1349,19 +1358,19 @@
      "gsax_per_60": 0.09
     },
     "away": {
-     "name": "Dylan Garand",
-     "id": 8482193,
+     "name": "Joonas Korpisalo",
+     "id": 8476914,
      "status": "unconfirmed",
      "source": "dailyfaceoff",
      "note": "Unconfirmed on DailyFaceoff",
-     "sv_raw": 0.9048,
-     "sv_shrunk": 0.8966,
-     "sv_last5": 0.8897,
-     "e10_sv_raw": 0.8985,
-     "starts_cur": 17,
-     "shots_weighted": 533,
-     "xg_ratio": 0.991,
-     "gsax_per_60": 0.1
+     "sv_raw": 0.8974,
+     "sv_shrunk": 0.8956,
+     "sv_last5": 0.8765,
+     "e10_sv_raw": 0.899,
+     "starts_cur": 8,
+     "shots_weighted": 872,
+     "xg_ratio": 1.0,
+     "gsax_per_60": -0.0
     }
    },
    "sides": {
@@ -1498,33 +1507,33 @@
       "prev_date": "2026-12-09"
      },
      "mults": {
-      "home_ice": 1.0312,
-      "off_shot_early": 0.9959,
-      "off_shot_full": 1.0057,
-      "opp_def_shot_early": 1.0278,
-      "opp_def_shot_full": 1.0242,
-      "finish": 0.9314,
-      "opp_goalie": 0.9912,
-      "opp_goalie_sv_shrunk": 0.8966,
+      "home_ice": 1.0307,
+      "off_shot_early": 0.9962,
+      "off_shot_full": 1.0059,
+      "opp_def_shot_early": 1.0281,
+      "opp_def_shot_full": 1.0243,
+      "finish": 0.9313,
+      "opp_goalie": 1.0004,
+      "opp_goalie_sv_shrunk": 0.8956,
       "context_total": 1.0,
       "early_context_total": 1.0
      },
      "context_detail": {},
      "early_context_detail": {},
      "faces_goalie": {
-      "name": "Dylan Garand",
-      "id": 8482193,
+      "name": "Joonas Korpisalo",
+      "id": 8476914,
       "status": "unconfirmed",
       "source": "dailyfaceoff",
       "note": "Unconfirmed on DailyFaceoff",
-      "sv_raw": 0.9048,
-      "sv_shrunk": 0.8966,
-      "sv_last5": 0.8897,
-      "e10_sv_raw": 0.8985,
-      "starts_cur": 17,
-      "shots_weighted": 533,
-      "xg_ratio": 0.991,
-      "gsax_per_60": 0.1
+      "sv_raw": 0.8974,
+      "sv_shrunk": 0.8956,
+      "sv_last5": 0.8765,
+      "e10_sv_raw": 0.899,
+      "starts_cur": 8,
+      "shots_weighted": 872,
+      "xg_ratio": 1.0,
+      "gsax_per_60": -0.0
      },
      "labels": {
       "team_profile": {
@@ -1533,7 +1542,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter unconfirmed (533 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (872 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -1541,16 +1550,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03194,
-      0.03845,
-      0.03845,
-      0.04389,
-      0.04389,
-      0.04398,
-      0.04398,
-      0.04398,
-      0.04398,
-      0.04398
+      0.03234,
+      0.03886,
+      0.03886,
+      0.04413,
+      0.04413,
+      0.04433,
+      0.04433,
+      0.04433,
+      0.04433,
+      0.04433
      ]
     },
     "away": {
@@ -1686,13 +1695,13 @@
       "prev_date": "2026-12-08"
      },
      "mults": {
-      "home_ice": 0.9698,
-      "off_shot_early": 0.9549,
-      "off_shot_full": 0.9625,
-      "opp_def_shot_early": 0.9958,
-      "opp_def_shot_full": 0.9863,
-      "finish": 1.0051,
-      "opp_goalie": 0.9994,
+      "home_ice": 0.9703,
+      "off_shot_early": 0.9552,
+      "off_shot_full": 0.9626,
+      "opp_def_shot_early": 0.9961,
+      "opp_def_shot_full": 0.9864,
+      "finish": 1.005,
+      "opp_goalie": 0.9995,
       "opp_goalie_sv_shrunk": 0.8957,
       "context_total": 1.0,
       "early_context_total": 1.0
@@ -1729,50 +1738,50 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03037,
-      0.03655,
-      0.03655,
-      0.04173,
-      0.04173,
-      0.04182,
-      0.04182,
-      0.04182,
-      0.04182,
-      0.04182
+      0.03049,
+      0.03664,
+      0.03664,
+      0.04161,
+      0.04161,
+      0.0418,
+      0.0418,
+      0.0418,
+      0.0418,
+      0.0418
      ]
     }
    },
    "league": {
-    "games_in_profile": 3122,
-    "home_mult": 1.0633,
+    "games_in_profile": 3133,
+    "home_mult": 1.0623,
     "league_sv": 0.8951,
-    "p_no_goal_5_league_observed": 0.6642,
-    "p_no_goal_10_league_observed": 0.4162,
+    "p_no_goal_5_league_observed": 0.6639,
+    "p_no_goal_10_league_observed": 0.4158,
     "base_rates_first_10": {
-     "0-1": 0.03278,
-     "1-2": 0.03946,
-     "2-3": 0.03946,
-     "3-4": 0.04505,
-     "4-5": 0.04505,
-     "5-6": 0.04514,
-     "6-7": 0.04514,
-     "7-8": 0.04514,
-     "8-9": 0.04514,
-     "9-10": 0.04514
+     "0-1": 0.03288,
+     "1-2": 0.03951,
+     "2-3": 0.03951,
+     "3-4": 0.04487,
+     "4-5": 0.04487,
+     "5-6": 0.04507,
+     "6-7": 0.04507,
+     "7-8": 0.04507,
+     "8-9": 0.04507,
+     "9-10": 0.04507
     },
     "context_effects": {
      "b2b_off": 0.9225,
-     "b2b_def": 1.0325,
-     "long_travel_def": 0.9954,
-     "tz_shift_def": 1.0174,
+     "b2b_def": 1.0324,
+     "long_travel_def": 0.9951,
+     "tz_shift_def": 1.0176,
      "three_in_four_def": 1.0138,
-     "mutual_fatigue_early": 0.9422
+     "mutual_fatigue_early": 0.9426
     },
     "context_samples": {
      "b2b_off": 957,
      "b2b_def": 957,
-     "long_travel_def": 1172,
-     "tz_shift_def": 577,
+     "long_travel_def": 1177,
+     "tz_shift_def": 578,
      "three_in_four_def": 1175,
      "mutual_fatigue_early": 271
     }
@@ -2143,18 +2152,18 @@
       ]
      },
      "away": {
-      "starts_on_record": 20,
-      "last_start": "2026-12-08",
-      "days_since_last_start": 3,
+      "starts_on_record": 60,
+      "last_start": "2026-12-07",
+      "days_since_last_start": 4,
       "started_last_night": false,
-      "shots_faced_last_start": 43,
-      "goals_against_last_start": 6,
-      "consecutive_team_starts": 1,
-      "starts_last_7_days": 1,
+      "shots_faced_last_start": 30,
+      "goals_against_last_start": 7,
+      "consecutive_team_starts": 0,
+      "starts_last_7_days": 2,
       "shots_faced_last_3": [
-       10,
-       24,
-       43
+       35,
+       37,
+       30
       ]
      }
     },
@@ -2180,12 +2189,12 @@
       "prev_date": "2026-12-08"
      },
      "mutual_fatigue": false,
-     "mutual_fatigue_mult": 0.9422,
+     "mutual_fatigue_mult": 0.9426,
      "league_rates": {
       "neither": {
-       "games": 1880,
-       "no_goal_5": 0.6606,
-       "no_goal_10": 0.4207
+       "games": 1891,
+       "no_goal_5": 0.6605,
+       "no_goal_10": 0.4204
       },
       "both": {
        "games": 271,
@@ -2209,9 +2218,9 @@
     ],
     "lineups": {
      "home": {
-      "updated_at": "2026-12-10T00:18:41.014Z",
-      "source_name": "@DetroitRedWings",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "updated_at": "2026-12-10T14:29:06.003Z",
+      "source_name": "Last Game (2026-12-09)",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
         "Emmitt Finnie",
@@ -2233,20 +2242,20 @@
         "Keegan Kolesar"
        ],
        "d1": [
-        "Ben Chiarot",
+        "Albert Johansson",
         "Moritz Seider"
        ],
        "d2": [
         "Simon Edvinsson",
-        "Anton Johansson"
-       ],
-       "d3": [
-        "Albert Johansson",
         "Justin Faulk"
        ],
+       "d3": [
+        "Anton Johansson",
+        "Ben Chiarot"
+       ],
        "g": [
-        "Daniil Tarasov",
-        "John Gibson"
+        "John Gibson",
+        "Daniil Tarasov"
        ],
        "pp1": [
         "Viktor Arvidsson",
@@ -2259,7 +2268,7 @@
         "Marco Kasper",
         "J.T. Compher",
         "Andrew Copp",
-        "Kirby Dach",
+        "Michael Brandsegg-Nyg\u00e5rd",
         "Justin Faulk"
        ]
       },
@@ -2312,11 +2321,11 @@
         "toi_last5": 19.6
        },
        {
-        "name": "Ben Chiarot",
+        "name": "Albert Johansson",
         "pos": "LD",
         "group": "d1",
-        "shots_last10_pg": 1.3,
-        "toi_last5": 20.0
+        "shots_last10_pg": 1.2,
+        "toi_last5": 18.0
        },
        {
         "name": "Moritz Seider",
@@ -2328,23 +2337,23 @@
       ]
      },
      "away": {
-      "updated_at": "2026-12-09T15:12:09.486Z",
-      "source_name": "Last Game (2026-12-08)",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "updated_at": "2026-12-10T17:58:47.938Z",
+      "source_name": "Remy Mastey",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
         "Tye Kartye",
-        "J.T. Miller",
+        "Mika Zibanejad",
         "Alexis Lafreni\u00e8re"
        ],
        "f2": [
         "Will Cuylle",
-        "Noah Laba",
+        "J.T. Miller",
         "Vladimir Tarasenko"
        ],
        "f3": [
-        "Taylor Raddysh",
         "Max Sasson",
+        "Noah Laba",
         "Jaroslav Chmelar"
        ],
        "f4": [
@@ -2365,20 +2374,20 @@
         "Sean Durzi"
        ],
        "g": [
-        "Dylan Garand",
-        "Joonas Korpisalo"
+        "Joonas Korpisalo",
+        "Dylan Garand"
        ],
        "pp1": [
-        "Will Cuylle",
-        "J.T. Miller",
         "Alexis Lafreni\u00e8re",
-        "Adam Fox",
-        "Vladimir Tarasenko"
+        "J.T. Miller",
+        "Vladimir Tarasenko",
+        "Mika Zibanejad",
+        "Adam Fox"
        ],
        "pp2": [
-        "Tye Kartye",
+        "Will Cuylle",
         "Glenn Gawdin",
-        "Jaroslav Chmelar",
+        "Tye Kartye",
         "Sean Durzi",
         "Vladislav Gavrikov"
        ]
@@ -2405,8 +2414,8 @@
         "pos": "IR3",
         "status": "ir",
         "game_time_decision": false,
-        "news": "Tolvanen (lower-body) has been placed on IR.",
-        "news_at": "2026-12-08T13:53:53.280-05:00"
+        "news": "Tolvanen will miss the next 3.5-4 months with a lower-body injury.",
+        "news_at": "2026-12-10T13:13:20.355-05:00"
        },
        {
         "name": "Gabriel Perreault",
@@ -2439,14 +2448,6 @@
         "game_time_decision": false,
         "news": "Dorofeyev (lower-body) is expected to be out week-to-week.",
         "news_at": "2026-12-05T16:44:15.743-05:00"
-       },
-       {
-        "name": "Mika Zibanejad",
-        "pos": "IR8",
-        "status": "dtd",
-        "game_time_decision": false,
-        "news": "Zibanejad (personal) will be out vs. Carolina on Tuesday.",
-        "news_at": "2026-12-08T15:25:15.057-05:00"
        }
       ],
       "top_unit": [
@@ -2458,11 +2459,11 @@
         "toi_last5": 17.8
        },
        {
-        "name": "J.T. Miller",
+        "name": "Mika Zibanejad",
         "pos": "C",
         "group": "f1",
-        "shots_last10_pg": 2.3,
-        "toi_last5": 19.2
+        "shots_last10_pg": 1.9,
+        "toi_last5": 20.2
        },
        {
         "name": "Alexis Lafreni\u00e8re",
@@ -2506,126 +2507,135 @@
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6857,
-     "fair": 1.458
+     "p": 0.6895,
+     "fair": 1.45
     },
     "o05_first5": {
-     "p": 0.3143,
-     "fair": 3.182
+     "p": 0.3105,
+     "fair": 3.221
     },
     "u05_first10": {
-     "p": 0.4501,
-     "fair": 2.222
+     "p": 0.4544,
+     "fair": 2.201
     },
     "o05_first10": {
-     "p": 0.5499,
-     "fair": 1.819
+     "p": 0.5456,
+     "fair": 1.833
     },
     "p1_minus05": {
      "pick": "PHI",
-     "p": 0.3831,
-     "fair": 2.61
+     "p": 0.3836,
+     "fair": 2.607
     },
     "p1_plus05": {
      "pick": "PHI",
-     "p": 0.7252,
-     "fair": 1.379
+     "p": 0.7259,
+     "fair": 1.378
     },
     "p1_ml": {
      "pick": "PHI",
-     "p": 0.3831,
-     "fair": 2.61,
-     "home": 0.3831,
-     "tie": 0.3422,
-     "away": 0.2748
+     "p": 0.3836,
+     "fair": 2.607,
+     "home": 0.3836,
+     "tie": 0.3423,
+     "away": 0.2741
     },
     "fg_ml": {
      "pick": "PHI",
-     "p": 0.6336,
+     "p": 0.6338,
      "fair": 1.578,
-     "home": 0.6336,
-     "away": 0.3664,
-     "home_reg": 0.5385,
-     "away_reg": 0.2867,
-     "reg_tie": 0.1748
+     "book_name": "BetOnline.ag",
+     "book": 1.55,
+     "edge": -0.0177,
+     "home": 0.6338,
+     "away": 0.3662,
+     "home_reg": 0.5393,
+     "away_reg": 0.2876,
+     "reg_tie": 0.1731
     },
     "fg_spread": {
      "pick": "PHI",
      "line": -1.5,
-     "p": 0.4104,
-     "fair": 2.437,
+     "p": 0.4105,
+     "fair": 2.436,
+     "book_name": "BetOnline.ag",
+     "book": 2.44,
+     "edge": 0.0015,
      "plus_pick": "PHI",
-     "plus_p": 0.8061
+     "plus_p": 0.8031
     },
     "fg_total": {
-     "mean": 5.802,
+     "mean": 5.812,
      "over55": 0.4963,
-     "over65": 0.3804
+     "over65": 0.3796,
+     "book_line": 6.0,
+     "book_over": 1.97,
+     "book_under": 1.88
     },
     "fg_over45": {
-     "p": 0.7201,
-     "fair": 1.389
+     "p": 0.7226,
+     "fair": 1.384
     },
     "home_over15": {
      "pick": "PHI",
-     "p": 0.8387,
-     "fair": 1.192
+     "p": 0.8381,
+     "fair": 1.193
     },
     "away_over15": {
      "pick": "CGY",
-     "p": 0.6937,
-     "fair": 1.441
+     "p": 0.6963,
+     "fair": 1.436
     },
     "p1_under25": {
-     "p": 0.7669,
-     "fair": 1.304
+     "p": 0.7656,
+     "fair": 1.306
     }
    },
    "analytic": {
-    "u05_first5": 0.6885,
-    "u05_first10": 0.4535
+    "u05_first5": 0.6882,
+    "u05_first10": 0.4533
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6885,
-     "lo": 0.6493,
-     "hi": 0.7276,
+     "p": 0.6882,
+     "lo": 0.6491,
+     "hi": 0.7274,
      "se_log_hazard": 0.0926
     },
     "first10": {
-     "p": 0.4535,
-     "lo": 0.3988,
-     "hi": 0.5081,
+     "p": 0.4533,
+     "lo": 0.3987,
+     "hi": 0.5079,
      "se_log_hazard": 0.0926
     }
    },
    "mc_se": {
-    "first5": 0.00147,
+    "first5": 0.00146,
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.0589,
-    0.0664,
-    0.0618,
+    0.0587,
     0.0665,
-    0.0607,
-    0.0556,
-    0.0505,
+    0.0614,
+    0.064,
+    0.06,
+    0.0553,
+    0.0506,
     0.0466,
-    0.0434,
-    0.0396
+    0.0428,
+    0.0398
    ],
    "p1": {
-    "home": 0.3831,
-    "tie": 0.3422,
-    "away": 0.2748,
+    "home": 0.3836,
+    "tie": 0.3423,
+    "away": 0.2741,
     "total_dist": [
-     0.1901,
-     0.3147,
-     0.262,
-     0.2331
+     0.1895,
+     0.316,
+     0.2601,
+     0.2344
     ],
-    "mean_total": 1.662
+    "mean_total": 1.665
    },
    "projected": {
     "home": 3.31,
@@ -2801,19 +2811,19 @@
       "prev_date": "2026-12-08"
      },
      "mults": {
-      "home_ice": 1.0312,
-      "off_shot_early": 0.9513,
-      "off_shot_full": 0.9513,
-      "opp_def_shot_early": 1.0409,
-      "opp_def_shot_full": 1.04,
-      "finish": 0.9886,
-      "opp_goalie": 0.9857,
+      "home_ice": 1.0307,
+      "off_shot_early": 0.9516,
+      "off_shot_full": 0.9515,
+      "opp_def_shot_early": 1.0435,
+      "opp_def_shot_full": 1.0429,
+      "finish": 0.9884,
+      "opp_goalie": 0.9858,
       "opp_goalie_sv_shrunk": 0.8972,
       "context_total": 1.0783,
       "early_context_total": 1.0
      },
      "context_detail": {
-      "opponent back-to-back": 1.0325,
+      "opponent back-to-back": 1.0324,
       "opponent 3 games in 4 nights": 1.0138,
       "rest edge +2 days": 1.0302
      },
@@ -2848,56 +2858,47 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03262,
-      0.03926,
-      0.03926,
-      0.04482,
-      0.04482,
-      0.04492,
-      0.04492,
-      0.04492,
-      0.04492,
-      0.04492
+      0.03279,
+      0.0394,
+      0.0394,
+      0.04474,
+      0.04474,
+      0.04495,
+      0.04495,
+      0.04495,
+      0.04495,
+      0.04495
      ]
     },
     "away": {
      "team": "CGY",
      "profile": {
-      "games_cur": 32,
+      "games_cur": 33,
       "games_prior": 164,
-      "xg_games": 97,
-      "xg_for_pg": 2.621,
-      "xg_against_pg": 3.016,
-      "e10_xg_for_pg": 0.431,
+      "xg_games": 98,
+      "xg_for_pg": 2.616,
+      "xg_against_pg": 3.034,
+      "e10_xg_for_pg": 0.428,
       "e10_xg_against_pg": 0.443,
-      "goals_per_xg": 0.893,
-      "e10_gf_pg": 0.314,
-      "e10_ga_pg": 0.457,
-      "e5_gf_pg": 0.138,
-      "e5_ga_pg": 0.232,
-      "e10_sog_for_pg": 4.79,
-      "e10_sog_against_pg": 4.79,
-      "sog_for_pg": 28.29,
-      "sog_against_pg": 29.56,
+      "goals_per_xg": 0.898,
+      "e10_gf_pg": 0.31,
+      "e10_ga_pg": 0.452,
+      "e5_gf_pg": 0.136,
+      "e5_ga_pg": 0.23,
+      "e10_sog_for_pg": 4.77,
+      "e10_sog_against_pg": 4.8,
+      "sog_for_pg": 28.24,
+      "sog_against_pg": 29.67,
       "gf_pg": 2.54,
-      "ga_pg": 3.14,
-      "sh_pct": 0.0896,
-      "e10_pen_taken_pg": 0.51,
-      "e10_pen_drawn_pg": 0.522,
-      "cur_no_goal_5_share": 0.688,
-      "cur_no_goal_10_share": 0.594,
-      "cur_scored_first5_share": 0.094,
-      "cur_allowed_first5_share": 0.25,
+      "ga_pg": 3.13,
+      "sh_pct": 0.09,
+      "e10_pen_taken_pg": 0.515,
+      "e10_pen_drawn_pg": 0.516,
+      "cur_no_goal_5_share": 0.697,
+      "cur_no_goal_10_share": 0.606,
+      "cur_scored_first5_share": 0.091,
+      "cur_allowed_first5_share": 0.242,
       "last_games": [
-       {
-        "date": "2026-11-19",
-        "opp": "MIN",
-        "home": true,
-        "first_goal_min": 0.42,
-        "gf5": 0,
-        "ga5": 1,
-        "score": "1-4"
-       },
        {
         "date": "2026-11-21",
         "opp": "CHI",
@@ -2978,6 +2979,15 @@
         "gf5": 0,
         "ga5": 1,
         "score": "6-5"
+       },
+       {
+        "date": "2026-12-10",
+        "opp": "NYI",
+        "home": false,
+        "first_goal_min": 16.93,
+        "gf5": 0,
+        "ga5": 0,
+        "score": "3-2"
        }
       ]
      },
@@ -2993,20 +3003,20 @@
       "prev_date": "2026-12-10"
      },
      "mults": {
-      "home_ice": 0.9698,
-      "off_shot_early": 1.0198,
-      "off_shot_full": 1.0118,
-      "opp_def_shot_early": 0.9642,
-      "opp_def_shot_full": 0.9664,
-      "finish": 0.8994,
+      "home_ice": 0.9703,
+      "off_shot_early": 1.0185,
+      "off_shot_full": 1.011,
+      "opp_def_shot_early": 0.9645,
+      "opp_def_shot_full": 0.9665,
+      "finish": 0.9005,
       "opp_goalie": 0.9968,
       "opp_goalie_sv_shrunk": 0.896,
-      "context_total": 0.9182,
+      "context_total": 0.918,
       "early_context_total": 1.0
      },
      "context_detail": {
       "own back-to-back": 0.9225,
-      "opponent travelled 2044 km": 0.9954
+      "opponent travelled 2044 km": 0.9951
      },
      "early_context_detail": {},
      "faces_goalie": {
@@ -3027,7 +3037,7 @@
      "labels": {
       "team_profile": {
        "label": "measured",
-       "note": "32 games this season + 164 last season"
+       "note": "33 games this season + 164 last season"
       },
       "opp_goalie": {
        "label": "partial",
@@ -3039,50 +3049,50 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.02803,
-      0.03373,
-      0.03373,
-      0.03851,
-      0.03851,
-      0.03859,
-      0.03859,
-      0.03859,
-      0.03859,
-      0.03859
+      0.02814,
+      0.0338,
+      0.0338,
+      0.03839,
+      0.03839,
+      0.03857,
+      0.03857,
+      0.03857,
+      0.03857,
+      0.03857
      ]
     }
    },
    "league": {
-    "games_in_profile": 3122,
-    "home_mult": 1.0633,
+    "games_in_profile": 3133,
+    "home_mult": 1.0623,
     "league_sv": 0.8951,
-    "p_no_goal_5_league_observed": 0.6642,
-    "p_no_goal_10_league_observed": 0.4162,
+    "p_no_goal_5_league_observed": 0.6639,
+    "p_no_goal_10_league_observed": 0.4158,
     "base_rates_first_10": {
-     "0-1": 0.03278,
-     "1-2": 0.03946,
-     "2-3": 0.03946,
-     "3-4": 0.04505,
-     "4-5": 0.04505,
-     "5-6": 0.04514,
-     "6-7": 0.04514,
-     "7-8": 0.04514,
-     "8-9": 0.04514,
-     "9-10": 0.04514
+     "0-1": 0.03288,
+     "1-2": 0.03951,
+     "2-3": 0.03951,
+     "3-4": 0.04487,
+     "4-5": 0.04487,
+     "5-6": 0.04507,
+     "6-7": 0.04507,
+     "7-8": 0.04507,
+     "8-9": 0.04507,
+     "9-10": 0.04507
     },
     "context_effects": {
      "b2b_off": 0.9225,
-     "b2b_def": 1.0325,
-     "long_travel_def": 0.9954,
-     "tz_shift_def": 1.0174,
+     "b2b_def": 1.0324,
+     "long_travel_def": 0.9951,
+     "tz_shift_def": 1.0176,
      "three_in_four_def": 1.0138,
-     "mutual_fatigue_early": 0.9422
+     "mutual_fatigue_early": 0.9426
     },
     "context_samples": {
      "b2b_off": 957,
      "b2b_def": 957,
-     "long_travel_def": 1172,
-     "tz_shift_def": 577,
+     "long_travel_def": 1177,
+     "tz_shift_def": 578,
      "three_in_four_def": 1175,
      "mutual_fatigue_early": 271
     }
@@ -3305,20 +3315,20 @@
      },
      "away": {
       "this_season": {
-       "games": 32,
-       "goal_in_5_share": 0.312,
-       "goal_in_10_share": 0.406,
-       "scored_in_5_share": 0.094,
-       "conceded_in_5_share": 0.25,
-       "sog10_for_pg": 4.53,
+       "games": 33,
+       "goal_in_5_share": 0.303,
+       "goal_in_10_share": 0.394,
+       "scored_in_5_share": 0.091,
+       "conceded_in_5_share": 0.242,
+       "sog10_for_pg": 4.45,
        "sog10_against_pg": 4.97,
-       "median_first_sog_for": 1.48,
-       "median_first_sog_against": 1.93,
-       "no_sog_first5_share": 0.094,
-       "pen_taken_10_pg": 0.59,
-       "pen_drawn_10_pg": 0.59,
+       "median_first_sog_for": 1.45,
+       "median_first_sog_against": 1.92,
+       "no_sog_first5_share": 0.091,
+       "pen_taken_10_pg": 0.61,
+       "pen_drawn_10_pg": 0.58,
        "home_goal_in_5_share": 0.312,
-       "away_goal_in_5_share": 0.312
+       "away_goal_in_5_share": 0.294
       },
       "last_season": {
        "games": 82,
@@ -3337,18 +3347,6 @@
        "away_goal_in_5_share": 0.293
       },
       "recent": [
-       {
-        "date": "2026-11-27",
-        "opp": "NJD",
-        "home": false,
-        "score": "3-5",
-        "result": "L 3-5",
-        "first_goal_min": 16.62,
-        "first_goal_team": "CGY",
-        "sog10_for": 3,
-        "sog10_against": 10,
-        "ended_in": "REG"
-       },
        {
         "date": "2026-11-28",
         "opp": "NYR",
@@ -3408,14 +3406,26 @@
         "sog10_for": 6,
         "sog10_against": 7,
         "ended_in": "REG"
+       },
+       {
+        "date": "2026-12-10",
+        "opp": "NYI",
+        "home": false,
+        "score": "3-2",
+        "result": "W 3-2",
+        "first_goal_min": 16.93,
+        "first_goal_team": "CGY",
+        "sog10_for": 2,
+        "sog10_against": 5,
+        "ended_in": "REG"
        }
       ],
       "previous_game": {
-       "date": "2026-12-08",
-       "opp": "NSH",
+       "date": "2026-12-10",
+       "opp": "NYI",
        "ended_in": "REG",
-       "score": "5-6",
-       "result": "W 6-5"
+       "score": "3-2",
+       "result": "W 3-2"
       }
      }
     },
@@ -3442,7 +3452,7 @@
       "started_last_night": false,
       "shots_faced_last_start": 34,
       "goals_against_last_start": 5,
-      "consecutive_team_starts": 2,
+      "consecutive_team_starts": 0,
       "starts_last_7_days": 2,
       "shots_faced_last_3": [
        30,
@@ -3473,12 +3483,12 @@
       "prev_date": "2026-12-10"
      },
      "mutual_fatigue": false,
-     "mutual_fatigue_mult": 0.9422,
+     "mutual_fatigue_mult": 0.9426,
      "league_rates": {
       "neither": {
-       "games": 1880,
-       "no_goal_5": 0.6606,
-       "no_goal_10": 0.4207
+       "games": 1891,
+       "no_goal_5": 0.6605,
+       "no_goal_10": 0.4204
       },
       "both": {
        "games": 271,
@@ -3502,24 +3512,24 @@
     ],
     "lineups": {
      "home": {
-      "updated_at": "2026-12-09T15:16:12.036Z",
-      "source_name": "Last Game (2026-12-08)",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "updated_at": "2026-12-10T16:56:22.836Z",
+      "source_name": "Jordan Hall",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
-        "Trevor Zegras",
-        "Christian Dvorak",
-        "Owen Tippett"
-       ],
-       "f2": [
         "Travis Konecny",
         "Noah Cates",
         "Matvei Michkov"
        ],
-       "f3": [
-        "Cole Knuble",
+       "f2": [
+        "Porter Martone",
         "Denver Barkey",
         "Tyson Foerster"
+       ],
+       "f3": [
+        "Trevor Zegras",
+        "Christian Dvorak",
+        "Owen Tippett"
        ],
        "f4": [
         "Michael Bunting",
@@ -3552,12 +3562,28 @@
        "pp2": [
         "Owen Tippett",
         "Christian Dvorak",
-        "Michael Bunting",
+        "Porter Martone",
         "Oliver Bonk",
         "Tyson Foerster"
        ]
       },
       "injuries": [
+       {
+        "name": "Porter Martone",
+        "pos": "LW",
+        "status": "game-time decision",
+        "game_time_decision": true,
+        "news": "Martone (illness) has a chance to return vs. Calgary on Friday.",
+        "news_at": "2026-12-10T13:19:03.745-05:00"
+       },
+       {
+        "name": "Porter Martone",
+        "pos": "SK3",
+        "status": "game-time decision",
+        "game_time_decision": true,
+        "news": "Martone (illness) has a chance to return vs. Calgary on Friday.",
+        "news_at": "2026-12-10T13:19:03.745-05:00"
+       },
        {
         "name": "Nikita Grebenkin",
         "pos": "IR1",
@@ -3579,31 +3605,31 @@
         "pos": "IR3",
         "status": "dtd",
         "game_time_decision": false,
-        "news": "Martone (illness) will not play Tuesday in Winnipeg.",
-        "news_at": "2026-12-08T18:34:24.143-05:00"
+        "news": "Martone (illness) has a chance to return vs. Calgary on Friday.",
+        "news_at": "2026-12-10T13:19:03.745-05:00"
        }
       ],
       "top_unit": [
        {
-        "name": "Trevor Zegras",
+        "name": "Travis Konecny",
         "pos": "LW",
         "group": "f1",
-        "shots_last10_pg": 1.3,
-        "toi_last5": 17.0
+        "shots_last10_pg": 2.3,
+        "toi_last5": 18.6
        },
        {
-        "name": "Christian Dvorak",
+        "name": "Noah Cates",
         "pos": "C",
         "group": "f1",
-        "shots_last10_pg": 1.8,
-        "toi_last5": 18.4
+        "shots_last10_pg": 1.1,
+        "toi_last5": 14.0
        },
        {
-        "name": "Owen Tippett",
+        "name": "Matvei Michkov",
         "pos": "RW",
         "group": "f1",
-        "shots_last10_pg": 1.8,
-        "toi_last5": 15.2
+        "shots_last10_pg": 1.9,
+        "toi_last5": 16.2
        },
        {
         "name": "Travis Sanheim",
@@ -3622,9 +3648,9 @@
       ]
      },
      "away": {
-      "updated_at": "2026-12-09T15:23:14.337Z",
-      "source_name": "Last Game (2026-12-08)",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "updated_at": "2026-12-10T16:54:21.083Z",
+      "source_name": "Derek Wills",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
         "Joel Farabee",
@@ -3659,8 +3685,8 @@
         "Zayne Parekh"
        ],
        "g": [
-        "Dustin Wolf",
-        "Devin Cooley"
+        "Devin Cooley",
+        "Dustin Wolf"
        ],
        "pp1": [
         "Joel Farabee",
@@ -3716,36 +3742,36 @@
         "name": "Joel Farabee",
         "pos": "LW",
         "group": "f1",
-        "shots_last10_pg": 2.9,
-        "toi_last5": 17.4
+        "shots_last10_pg": 2.8,
+        "toi_last5": 17.0
        },
        {
         "name": "Morgan Frost",
         "pos": "C",
         "group": "f1",
-        "shots_last10_pg": 1.6,
-        "toi_last5": 15.6
+        "shots_last10_pg": 1.7,
+        "toi_last5": 15.8
        },
        {
         "name": "Matt Coronato",
         "pos": "RW",
         "group": "f1",
-        "shots_last10_pg": 3.0,
-        "toi_last5": 17.0
+        "shots_last10_pg": 3.2,
+        "toi_last5": 16.2
        },
        {
         "name": "Jacob Middleton",
         "pos": "LD",
         "group": "d1",
-        "shots_last10_pg": 1.0,
-        "toi_last5": 19.0
+        "shots_last10_pg": 1.1,
+        "toi_last5": 20.0
        },
        {
         "name": "Zach Whitecloud",
         "pos": "RD",
         "group": "d1",
-        "shots_last10_pg": 1.2,
-        "toi_last5": 22.2
+        "shots_last10_pg": 1.3,
+        "toi_last5": 22.6
        }
       ]
      }
@@ -3768,130 +3794,139 @@
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6664,
-     "fair": 1.501
+     "p": 0.6713,
+     "fair": 1.49
     },
     "o05_first5": {
-     "p": 0.3336,
-     "fair": 2.998
+     "p": 0.3287,
+     "fair": 3.042
     },
     "u05_first10": {
-     "p": 0.4229,
-     "fair": 2.365
+     "p": 0.4289,
+     "fair": 2.331
     },
     "o05_first10": {
-     "p": 0.5771,
-     "fair": 1.733
+     "p": 0.5711,
+     "fair": 1.751
     },
     "p1_minus05": {
      "pick": "CAR",
-     "p": 0.4434,
-     "fair": 2.255
+     "p": 0.4424,
+     "fair": 2.26
     },
     "p1_plus05": {
      "pick": "CAR",
-     "p": 0.7629,
-     "fair": 1.311
+     "p": 0.7651,
+     "fair": 1.307
     },
     "p1_ml": {
      "pick": "CAR",
-     "p": 0.4434,
-     "fair": 2.255,
-     "home": 0.4434,
-     "tie": 0.3195,
-     "away": 0.2371
+     "p": 0.4424,
+     "fair": 2.26,
+     "home": 0.4424,
+     "tie": 0.3226,
+     "away": 0.2349
     },
     "fg_ml": {
      "pick": "CAR",
-     "p": 0.7141,
-     "fair": 1.4,
-     "home": 0.7141,
-     "away": 0.2859,
-     "home_reg": 0.6263,
-     "away_reg": 0.2226,
-     "reg_tie": 0.1512
+     "p": 0.7122,
+     "fair": 1.404,
+     "book_name": "LowVig.ag",
+     "book": 1.26,
+     "edge": -0.1027,
+     "home": 0.7122,
+     "away": 0.2878,
+     "home_reg": 0.6246,
+     "away_reg": 0.2233,
+     "reg_tie": 0.1522
     },
     "fg_spread": {
      "pick": "CAR",
      "line": -1.5,
-     "p": 0.5038,
-     "fair": 1.985,
+     "p": 0.5022,
+     "fair": 1.991,
+     "book_name": "LowVig.ag",
+     "book": 1.67,
+     "edge": -0.1614,
      "plus_pick": "CAR",
-     "plus_p": 0.8529
+     "plus_p": 0.8526
     },
     "fg_total": {
-     "mean": 6.218,
-     "over55": 0.5686,
-     "over65": 0.4458
+     "mean": 6.201,
+     "over55": 0.5648,
+     "over65": 0.4432,
+     "book_line": 6.5,
+     "book_over": 2.02,
+     "book_under": 1.83
     },
     "fg_over45": {
-     "p": 0.7729,
+     "p": 0.7727,
      "fair": 1.294
     },
     "home_over15": {
      "pick": "CAR",
-     "p": 0.8903,
-     "fair": 1.123
+     "p": 0.8889,
+     "fair": 1.125
     },
     "away_over15": {
      "pick": "NYI",
-     "p": 0.6776,
-     "fair": 1.476
+     "p": 0.6765,
+     "fair": 1.478
     },
     "p1_under25": {
-     "p": 0.7321,
-     "fair": 1.366
+     "p": 0.7339,
+     "fair": 1.363
     }
    },
    "analytic": {
-    "u05_first5": 0.6679,
-    "u05_first10": 0.4252
+    "u05_first5": 0.6684,
+    "u05_first10": 0.4261
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6679,
-     "lo": 0.6301,
-     "hi": 0.7057,
+     "p": 0.6684,
+     "lo": 0.6307,
+     "hi": 0.7062,
      "se_log_hazard": 0.0852
     },
     "first10": {
-     "p": 0.4252,
-     "lo": 0.3743,
-     "hi": 0.4762,
+     "p": 0.4261,
+     "lo": 0.3752,
+     "hi": 0.4771,
      "se_log_hazard": 0.0852
     }
    },
    "mc_se": {
     "first5": 0.00149,
-    "first10": 0.00156
+    "first10": 0.00157
    },
    "first_goal_hist": [
-    0.0641,
-    0.0712,
-    0.0653,
-    0.0696,
-    0.0634,
-    0.0577,
-    0.0529,
-    0.0477,
-    0.0449,
-    0.0404
+    0.0631,
+    0.0704,
+    0.0659,
+    0.0676,
+    0.0617,
+    0.0575,
+    0.0523,
+    0.0472,
+    0.0439,
+    0.0415
    ],
    "p1": {
-    "home": 0.4434,
-    "tie": 0.3195,
-    "away": 0.2371,
+    "home": 0.4424,
+    "tie": 0.3226,
+    "away": 0.2349,
     "total_dist": [
-     0.1655,
-     0.2974,
-     0.2692,
-     0.2679
+     0.1671,
+     0.2978,
+     0.269,
+     0.2661
     ],
-    "mean_total": 1.797
+    "mean_total": 1.79
    },
    "projected": {
-    "home": 3.8,
-    "away": 2.42,
+    "home": 3.79,
+    "away": 2.41,
     "median": [
      4,
      2
@@ -4063,19 +4098,19 @@
       "prev_date": "2026-12-08"
      },
      "mults": {
-      "home_ice": 1.0312,
-      "off_shot_early": 1.1238,
-      "off_shot_full": 1.1102,
-      "opp_def_shot_early": 1.0089,
-      "opp_def_shot_full": 1.0117,
-      "finish": 1.0016,
-      "opp_goalie": 1.0017,
+      "home_ice": 1.0307,
+      "off_shot_early": 1.1242,
+      "off_shot_full": 1.1104,
+      "opp_def_shot_early": 1.0076,
+      "opp_def_shot_full": 1.0109,
+      "finish": 1.0015,
+      "opp_goalie": 1.0018,
       "opp_goalie_sv_shrunk": 0.8955,
-      "context_total": 1.0637,
+      "context_total": 1.0636,
       "early_context_total": 1.0
      },
      "context_detail": {
-      "opponent back-to-back": 1.0325,
+      "opponent back-to-back": 1.0324,
       "rest edge +2 days": 1.0302
      },
      "early_context_detail": {},
@@ -4109,56 +4144,47 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03845,
-      0.04629,
-      0.04629,
-      0.05284,
-      0.05284,
-      0.05295,
-      0.05295,
-      0.05295,
-      0.05295,
-      0.05295
+      0.03852,
+      0.04628,
+      0.04628,
+      0.05256,
+      0.05256,
+      0.0528,
+      0.0528,
+      0.0528,
+      0.0528,
+      0.0528
      ]
     },
     "away": {
      "team": "NYI",
      "profile": {
-      "games_cur": 30,
+      "games_cur": 31,
       "games_prior": 164,
-      "xg_games": 95,
-      "xg_for_pg": 2.797,
-      "xg_against_pg": 3.03,
-      "e10_xg_for_pg": 0.457,
-      "e10_xg_against_pg": 0.443,
-      "goals_per_xg": 0.932,
-      "e10_gf_pg": 0.346,
-      "e10_ga_pg": 0.376,
-      "e5_gf_pg": 0.191,
-      "e5_ga_pg": 0.186,
+      "xg_games": 96,
+      "xg_for_pg": 2.817,
+      "xg_against_pg": 3.02,
+      "e10_xg_for_pg": 0.456,
+      "e10_xg_against_pg": 0.441,
+      "goals_per_xg": 0.923,
+      "e10_gf_pg": 0.343,
+      "e10_ga_pg": 0.372,
+      "e5_gf_pg": 0.189,
+      "e5_ga_pg": 0.184,
       "e10_sog_for_pg": 4.49,
-      "e10_sog_against_pg": 4.48,
-      "sog_for_pg": 27.79,
-      "sog_against_pg": 28.29,
-      "gf_pg": 2.72,
+      "e10_sog_against_pg": 4.46,
+      "sog_for_pg": 27.93,
+      "sog_against_pg": 28.24,
+      "gf_pg": 2.71,
       "ga_pg": 2.84,
-      "sh_pct": 0.0977,
-      "e10_pen_taken_pg": 0.395,
-      "e10_pen_drawn_pg": 0.408,
-      "cur_no_goal_5_share": 0.8,
-      "cur_no_goal_10_share": 0.467,
-      "cur_scored_first5_share": 0.133,
-      "cur_allowed_first5_share": 0.1,
+      "sh_pct": 0.097,
+      "e10_pen_taken_pg": 0.391,
+      "e10_pen_drawn_pg": 0.414,
+      "cur_no_goal_5_share": 0.806,
+      "cur_no_goal_10_share": 0.484,
+      "cur_scored_first5_share": 0.129,
+      "cur_allowed_first5_share": 0.097,
       "last_games": [
-       {
-        "date": "2026-11-19",
-        "opp": "WPG",
-        "home": false,
-        "first_goal_min": 2.58,
-        "gf5": 1,
-        "ga5": 1,
-        "score": "3-4"
-       },
        {
         "date": "2026-11-21",
         "opp": "DET",
@@ -4239,6 +4265,15 @@
         "gf5": 0,
         "ga5": 0,
         "score": "1-2"
+       },
+       {
+        "date": "2026-12-10",
+        "opp": "CGY",
+        "home": true,
+        "first_goal_min": 16.93,
+        "gf5": 0,
+        "ga5": 0,
+        "score": "2-3"
        }
       ]
      },
@@ -4254,12 +4289,12 @@
       "prev_date": "2026-12-10"
      },
      "mults": {
-      "home_ice": 0.9698,
-      "off_shot_early": 1.0009,
-      "off_shot_full": 1.0008,
-      "opp_def_shot_early": 0.9021,
-      "opp_def_shot_full": 0.9097,
-      "finish": 0.9433,
+      "home_ice": 0.9703,
+      "off_shot_early": 1.0038,
+      "off_shot_full": 1.004,
+      "opp_def_shot_early": 0.9024,
+      "opp_def_shot_full": 0.9098,
+      "finish": 0.9389,
       "opp_goalie": 1.0015,
       "opp_goalie_sv_shrunk": 0.8955,
       "context_total": 0.9225,
@@ -4287,7 +4322,7 @@
      "labels": {
       "team_profile": {
        "label": "measured",
-       "note": "30 games this season + 164 last season"
+       "note": "31 games this season + 164 last season"
       },
       "opp_goalie": {
        "label": "partial",
@@ -4299,50 +4334,50 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.02712,
-      0.03264,
-      0.03264,
-      0.03727,
-      0.03727,
-      0.03735,
-      0.03735,
-      0.03735,
-      0.03735,
-      0.03735
+      0.02717,
+      0.03265,
+      0.03265,
+      0.03708,
+      0.03708,
+      0.03725,
+      0.03725,
+      0.03725,
+      0.03725,
+      0.03725
      ]
     }
    },
    "league": {
-    "games_in_profile": 3122,
-    "home_mult": 1.0633,
+    "games_in_profile": 3133,
+    "home_mult": 1.0623,
     "league_sv": 0.8951,
-    "p_no_goal_5_league_observed": 0.6642,
-    "p_no_goal_10_league_observed": 0.4162,
+    "p_no_goal_5_league_observed": 0.6639,
+    "p_no_goal_10_league_observed": 0.4158,
     "base_rates_first_10": {
-     "0-1": 0.03278,
-     "1-2": 0.03946,
-     "2-3": 0.03946,
-     "3-4": 0.04505,
-     "4-5": 0.04505,
-     "5-6": 0.04514,
-     "6-7": 0.04514,
-     "7-8": 0.04514,
-     "8-9": 0.04514,
-     "9-10": 0.04514
+     "0-1": 0.03288,
+     "1-2": 0.03951,
+     "2-3": 0.03951,
+     "3-4": 0.04487,
+     "4-5": 0.04487,
+     "5-6": 0.04507,
+     "6-7": 0.04507,
+     "7-8": 0.04507,
+     "8-9": 0.04507,
+     "9-10": 0.04507
     },
     "context_effects": {
      "b2b_off": 0.9225,
-     "b2b_def": 1.0325,
-     "long_travel_def": 0.9954,
-     "tz_shift_def": 1.0174,
+     "b2b_def": 1.0324,
+     "long_travel_def": 0.9951,
+     "tz_shift_def": 1.0176,
      "three_in_four_def": 1.0138,
-     "mutual_fatigue_early": 0.9422
+     "mutual_fatigue_early": 0.9426
     },
     "context_samples": {
      "b2b_off": 957,
      "b2b_def": 957,
-     "long_travel_def": 1172,
-     "tz_shift_def": 577,
+     "long_travel_def": 1177,
+     "tz_shift_def": 578,
      "three_in_four_def": 1175,
      "mutual_fatigue_early": 271
     }
@@ -4582,19 +4617,19 @@
      },
      "away": {
       "this_season": {
-       "games": 30,
-       "goal_in_5_share": 0.2,
-       "goal_in_10_share": 0.533,
-       "scored_in_5_share": 0.133,
-       "conceded_in_5_share": 0.1,
-       "sog10_for_pg": 4.7,
-       "sog10_against_pg": 4.37,
-       "median_first_sog_for": 2.07,
-       "median_first_sog_against": 1.94,
-       "no_sog_first5_share": 0.167,
-       "pen_taken_10_pg": 0.3,
-       "pen_drawn_10_pg": 0.37,
-       "home_goal_in_5_share": 0.125,
+       "games": 31,
+       "goal_in_5_share": 0.194,
+       "goal_in_10_share": 0.516,
+       "scored_in_5_share": 0.129,
+       "conceded_in_5_share": 0.097,
+       "sog10_for_pg": 4.71,
+       "sog10_against_pg": 4.29,
+       "median_first_sog_for": 2.03,
+       "median_first_sog_against": 1.93,
+       "no_sog_first5_share": 0.161,
+       "pen_taken_10_pg": 0.29,
+       "pen_drawn_10_pg": 0.39,
+       "home_goal_in_5_share": 0.118,
        "away_goal_in_5_share": 0.286
       },
       "last_season": {
@@ -4614,18 +4649,6 @@
        "away_goal_in_5_share": 0.439
       },
       "recent": [
-       {
-        "date": "2026-11-27",
-        "opp": "WPG",
-        "home": true,
-        "score": "3-1",
-        "result": "L 1-3",
-        "first_goal_min": 17.07,
-        "first_goal_team": "WPG",
-        "sog10_for": 4,
-        "sog10_against": 7,
-        "ended_in": "REG"
-       },
        {
         "date": "2026-11-28",
         "opp": "PHI",
@@ -4685,14 +4708,26 @@
         "sog10_for": 4,
         "sog10_against": 4,
         "ended_in": "SO"
+       },
+       {
+        "date": "2026-12-10",
+        "opp": "CGY",
+        "home": true,
+        "score": "3-2",
+        "result": "L 2-3",
+        "first_goal_min": 16.93,
+        "first_goal_team": "CGY",
+        "sog10_for": 5,
+        "sog10_against": 2,
+        "ended_in": "REG"
        }
       ],
       "previous_game": {
-       "date": "2026-12-07",
-       "opp": "COL",
-       "ended_in": "SO",
-       "score": "2-1",
-       "result": "L 1-2"
+       "date": "2026-12-10",
+       "opp": "CGY",
+       "ended_in": "REG",
+       "score": "3-2",
+       "result": "L 2-3"
       }
      }
     },
@@ -4750,12 +4785,12 @@
       "prev_date": "2026-12-10"
      },
      "mutual_fatigue": false,
-     "mutual_fatigue_mult": 0.9422,
+     "mutual_fatigue_mult": 0.9426,
      "league_rates": {
       "neither": {
-       "games": 1880,
-       "no_goal_5": 0.6606,
-       "no_goal_10": 0.4207
+       "games": 1891,
+       "no_goal_5": 0.6605,
+       "no_goal_10": 0.4204
       },
       "both": {
        "games": 271,
@@ -4781,7 +4816,7 @@
      "home": {
       "updated_at": "2026-12-09T15:12:51.793Z",
       "source_name": "Last Game (2026-12-08)",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
         "Andrei Svechnikov",
@@ -4885,7 +4920,7 @@
      "away": {
       "updated_at": "2026-12-09T16:16:23.102Z",
       "source_name": "Stefen Rosner",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
         "Simon Holmstrom",
@@ -4944,8 +4979,8 @@
         "pos": "LD",
         "status": "game-time decision",
         "game_time_decision": true,
-        "news": "Pelech (personal) is hopeful to play vs. Calgary on Thursday.",
-        "news_at": "2026-12-09T13:53:33.484-05:00"
+        "news": "Pelech (personal) will play vs. Calgary on Thursday.",
+        "news_at": "2026-12-10T18:38:26.749-05:00"
        },
        {
         "name": "Alexander Romanov",
@@ -4992,8 +5027,8 @@
         "pos": "SK3",
         "status": "game-time decision",
         "game_time_decision": true,
-        "news": "Pelech (personal) is hopeful to play vs. Calgary on Thursday.",
-        "news_at": "2026-12-09T13:53:33.484-05:00"
+        "news": "Pelech (personal) will play vs. Calgary on Thursday.",
+        "news_at": "2026-12-10T18:38:26.749-05:00"
        }
       ],
       "top_unit": [
@@ -5001,36 +5036,36 @@
         "name": "Simon Holmstrom",
         "pos": "LW",
         "group": "f1",
-        "shots_last10_pg": 1.3,
-        "toi_last5": 17.2
+        "shots_last10_pg": 1.6,
+        "toi_last5": 17.6
        },
        {
         "name": "Bo Horvat",
         "pos": "C",
         "group": "f1",
-        "shots_last10_pg": 2.0,
-        "toi_last5": 19.6
+        "shots_last10_pg": 2.8,
+        "toi_last5": 20.0
        },
        {
         "name": "Quinn Finley",
         "pos": "RW",
         "group": "f1",
-        "shots_last10_pg": null,
-        "toi_last5": null
+        "shots_last10_pg": 0.2,
+        "toi_last5": 2.6
        },
        {
         "name": "Adam Pelech",
         "pos": "LD",
         "group": "d1",
         "shots_last10_pg": 1.6,
-        "toi_last5": 20.4
+        "toi_last5": 19.2
        },
        {
         "name": "Matthew Schaefer",
         "pos": "RD",
         "group": "d1",
-        "shots_last10_pg": 2.8,
-        "toi_last5": 26.6
+        "shots_last10_pg": 2.7,
+        "toi_last5": 28.0
        }
       ]
      }
@@ -5053,96 +5088,105 @@
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6737,
+     "p": 0.674,
      "fair": 1.484
     },
     "o05_first5": {
-     "p": 0.3263,
-     "fair": 3.064
+     "p": 0.326,
+     "fair": 3.067
     },
     "u05_first10": {
-     "p": 0.4337,
-     "fair": 2.306
+     "p": 0.4351,
+     "fair": 2.298
     },
     "o05_first10": {
-     "p": 0.5663,
-     "fair": 1.766
+     "p": 0.5649,
+     "fair": 1.77
     },
     "p1_minus05": {
      "pick": "LAK",
-     "p": 0.3517,
-     "fair": 2.844
+     "p": 0.3521,
+     "fair": 2.84
     },
     "p1_plus05": {
      "pick": "LAK",
-     "p": 0.6867,
-     "fair": 1.456
+     "p": 0.6886,
+     "fair": 1.452
     },
     "p1_ml": {
      "pick": "LAK",
-     "p": 0.3517,
-     "fair": 2.844,
-     "home": 0.3133,
-     "tie": 0.335,
-     "away": 0.3517
+     "p": 0.3521,
+     "fair": 2.84,
+     "home": 0.3114,
+     "tie": 0.3365,
+     "away": 0.3521
     },
     "fg_ml": {
      "pick": "LAK",
-     "p": 0.5396,
-     "fair": 1.853,
-     "home": 0.4604,
-     "away": 0.5396,
-     "home_reg": 0.3756,
-     "away_reg": 0.4497,
-     "reg_tie": 0.1747
+     "p": 0.5401,
+     "fair": 1.851,
+     "book_name": "DraftKings",
+     "book": 1.77,
+     "edge": -0.044,
+     "home": 0.4599,
+     "away": 0.5401,
+     "home_reg": 0.376,
+     "away_reg": 0.4488,
+     "reg_tie": 0.1752
     },
     "fg_spread": {
      "pick": "LAK",
      "line": -1.5,
-     "p": 0.332,
-     "fair": 3.012,
+     "p": 0.3322,
+     "fair": 3.01,
+     "book_name": "Bovada",
+     "book": 2.9,
+     "edge": -0.0365,
      "plus_pick": "LAK",
-     "plus_p": 0.7311
+     "plus_p": 0.7308
     },
     "fg_total": {
-     "mean": 6.11,
-     "over55": 0.5459,
-     "over65": 0.4315
+     "mean": 6.115,
+     "over55": 0.5474,
+     "over65": 0.4345,
+     "book_line": 6.5,
+     "book_over": 1.98,
+     "book_under": 1.9
     },
     "fg_over45": {
-     "p": 0.7605,
-     "fair": 1.315
+     "p": 0.7622,
+     "fair": 1.312
     },
     "home_over15": {
      "pick": "SJS",
-     "p": 0.7766,
-     "fair": 1.288
+     "p": 0.7783,
+     "fair": 1.285
     },
     "away_over15": {
      "pick": "LAK",
-     "p": 0.8146,
-     "fair": 1.228
+     "p": 0.8147,
+     "fair": 1.227
     },
     "p1_under25": {
-     "p": 0.7437,
-     "fair": 1.345
+     "p": 0.7444,
+     "fair": 1.343
     }
    },
    "analytic": {
-    "u05_first5": 0.6748,
-    "u05_first10": 0.4347
+    "u05_first5": 0.6749,
+    "u05_first10": 0.4349
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6748,
-     "lo": 0.6373,
-     "hi": 0.7123,
+     "p": 0.6749,
+     "lo": 0.6374,
+     "hi": 0.7124,
      "se_log_hazard": 0.0859
     },
     "first10": {
-     "p": 0.4347,
-     "lo": 0.3835,
-     "hi": 0.4858,
+     "p": 0.4349,
+     "lo": 0.3837,
+     "hi": 0.486,
      "se_log_hazard": 0.0859
     }
    },
@@ -5151,32 +5195,32 @@
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.0628,
-    0.0697,
-    0.0642,
-    0.0664,
-    0.0632,
-    0.0586,
-    0.0515,
-    0.0467,
-    0.0442,
-    0.039
+    0.062,
+    0.0698,
+    0.0653,
+    0.0673,
+    0.0617,
+    0.0564,
+    0.0509,
+    0.0486,
+    0.0428,
+    0.0401
    ],
    "p1": {
-    "home": 0.3133,
-    "tie": 0.335,
-    "away": 0.3517,
+    "home": 0.3114,
+    "tie": 0.3365,
+    "away": 0.3521,
     "total_dist": [
-     0.1743,
-     0.3037,
-     0.2657,
-     0.2564
+     0.1734,
+     0.3041,
+     0.2669,
+     0.2556
     ],
-    "mean_total": 1.749
+    "mean_total": 1.75
    },
    "projected": {
     "home": 2.94,
-    "away": 3.17,
+    "away": 3.18,
     "median": [
      3,
      3
@@ -5348,13 +5392,13 @@
       "prev_date": "2026-12-09"
      },
      "mults": {
-      "home_ice": 1.0312,
-      "off_shot_early": 0.9785,
-      "off_shot_full": 0.976,
-      "opp_def_shot_early": 0.9734,
-      "opp_def_shot_full": 0.9836,
-      "finish": 0.9586,
-      "opp_goalie": 0.9934,
+      "home_ice": 1.0307,
+      "off_shot_early": 0.9789,
+      "off_shot_full": 0.9762,
+      "opp_def_shot_early": 0.9737,
+      "opp_def_shot_full": 0.9837,
+      "finish": 0.9584,
+      "opp_goalie": 0.9935,
       "opp_goalie_sv_shrunk": 0.8964,
       "context_total": 1.0,
       "early_context_total": 1.0
@@ -5391,16 +5435,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03066,
-      0.03691,
-      0.03691,
-      0.04213,
-      0.04213,
-      0.04222,
-      0.04222,
-      0.04222,
-      0.04222,
-      0.04222
+      0.03076,
+      0.03695,
+      0.03695,
+      0.04197,
+      0.04197,
+      0.04216,
+      0.04216,
+      0.04216,
+      0.04216,
+      0.04216
      ]
     },
     "away": {
@@ -5536,13 +5580,13 @@
       "prev_date": "2026-12-09"
      },
      "mults": {
-      "home_ice": 0.9698,
-      "off_shot_early": 0.9982,
-      "off_shot_full": 1.0025,
-      "opp_def_shot_early": 1.0712,
-      "opp_def_shot_full": 1.0561,
-      "finish": 0.9555,
-      "opp_goalie": 1.023,
+      "home_ice": 0.9703,
+      "off_shot_early": 0.9985,
+      "off_shot_full": 1.0027,
+      "opp_def_shot_early": 1.0717,
+      "opp_def_shot_full": 1.0562,
+      "finish": 0.9554,
+      "opp_goalie": 1.0231,
       "opp_goalie_sv_shrunk": 0.8933,
       "context_total": 1.0138,
       "early_context_total": 1.0
@@ -5581,50 +5625,50 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03323,
-      0.04,
-      0.04,
-      0.04566,
-      0.04566,
-      0.04576,
-      0.04576,
-      0.04576,
-      0.04576,
-      0.04576
+      0.03337,
+      0.04009,
+      0.04009,
+      0.04553,
+      0.04553,
+      0.04574,
+      0.04574,
+      0.04574,
+      0.04574,
+      0.04574
      ]
     }
    },
    "league": {
-    "games_in_profile": 3122,
-    "home_mult": 1.0633,
+    "games_in_profile": 3133,
+    "home_mult": 1.0623,
     "league_sv": 0.8951,
-    "p_no_goal_5_league_observed": 0.6642,
-    "p_no_goal_10_league_observed": 0.4162,
+    "p_no_goal_5_league_observed": 0.6639,
+    "p_no_goal_10_league_observed": 0.4158,
     "base_rates_first_10": {
-     "0-1": 0.03278,
-     "1-2": 0.03946,
-     "2-3": 0.03946,
-     "3-4": 0.04505,
-     "4-5": 0.04505,
-     "5-6": 0.04514,
-     "6-7": 0.04514,
-     "7-8": 0.04514,
-     "8-9": 0.04514,
-     "9-10": 0.04514
+     "0-1": 0.03288,
+     "1-2": 0.03951,
+     "2-3": 0.03951,
+     "3-4": 0.04487,
+     "4-5": 0.04487,
+     "5-6": 0.04507,
+     "6-7": 0.04507,
+     "7-8": 0.04507,
+     "8-9": 0.04507,
+     "9-10": 0.04507
     },
     "context_effects": {
      "b2b_off": 0.9225,
-     "b2b_def": 1.0325,
-     "long_travel_def": 0.9954,
-     "tz_shift_def": 1.0174,
+     "b2b_def": 1.0324,
+     "long_travel_def": 0.9951,
+     "tz_shift_def": 1.0176,
      "three_in_four_def": 1.0138,
-     "mutual_fatigue_early": 0.9422
+     "mutual_fatigue_early": 0.9426
     },
     "context_samples": {
      "b2b_off": 957,
      "b2b_def": 957,
-     "long_travel_def": 1172,
-     "tz_shift_def": 577,
+     "long_travel_def": 1177,
+     "tz_shift_def": 578,
      "three_in_four_def": 1175,
      "mutual_fatigue_early": 271
     }
@@ -6032,12 +6076,12 @@
       "prev_date": "2026-12-09"
      },
      "mutual_fatigue": false,
-     "mutual_fatigue_mult": 0.9422,
+     "mutual_fatigue_mult": 0.9426,
      "league_rates": {
       "neither": {
-       "games": 1880,
-       "no_goal_5": 0.6606,
-       "no_goal_10": 0.4207
+       "games": 1891,
+       "no_goal_5": 0.6605,
+       "no_goal_10": 0.4204
       },
       "both": {
        "games": 271,
@@ -6061,9 +6105,9 @@
     ],
     "lineups": {
      "home": {
-      "updated_at": "2026-12-10T02:23:34.887Z",
-      "source_name": "Sheng Peng",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "updated_at": "2026-12-10T14:54:09.442Z",
+      "source_name": "Last Game (2026-12-09)",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
         "Ivar Stenberg",
@@ -6173,9 +6217,9 @@
       ]
      },
      "away": {
-      "updated_at": "2026-12-06T15:34:47.632Z",
-      "source_name": "Last Game (2026-12-05)",
-      "fetched_utc": "2026-12-10 08:09 UTC",
+      "updated_at": "2026-12-10T14:55:14.171Z",
+      "source_name": "Last Game (2026-12-09)",
+      "fetched_utc": "2026-12-11 07:03 UTC",
       "lines": {
        "f1": [
         "Artemi Panarin",
@@ -6604,7 +6648,7 @@
     "status": "model"
    },
    {
-    "factor": "Expected goals (MoneyPuck shot quality): shot-quality rates for and against, finishing as goals over xG, goalie as goals over xG faced (3,122 games loaded)",
+    "factor": "Expected goals (MoneyPuck shot quality): shot-quality rates for and against, finishing as goals over xG, goalie as goals over xG faced (3,130 games loaded)",
     "status": "shown"
    },
    {
@@ -6620,7 +6664,7 @@
     "status": "unavailable"
    }
   ],
-  "xg_games": 3122,
+  "xg_games": 3130,
   "base_rates_by_season": {
    "20242025": {
     "games": 1312,
@@ -6633,16 +6677,16 @@
     "no_goal_10": 0.4123
    },
    "20262027": {
-    "games": 498,
-    "no_goal_5": 0.6627,
-    "no_goal_10": 0.4036
+    "games": 509,
+    "no_goal_5": 0.6621,
+    "no_goal_10": 0.4028
    }
   },
   "schedule_rates": {
    "neither": {
-    "games": 1880,
-    "no_goal_5": 0.6606,
-    "no_goal_10": 0.4207
+    "games": 1891,
+    "no_goal_5": 0.6605,
+    "no_goal_10": 0.4204
    },
    "both": {
     "games": 271,
@@ -6656,11 +6700,11 @@
    }
   },
   "tested": {
-   "games": 3122,
-   "baseline_no_goal_5": 0.6646,
+   "games": 3133,
+   "baseline_no_goal_5": 0.6645,
    "goalie_workload": {
     "2 to 6 days since last start": {
-     "team_games": 4863,
+     "team_games": 4881,
      "no_goal_5": 0.6595
     },
     "consecutive nights": {
@@ -6668,45 +6712,45 @@
      "no_goal_5": 0.6667
     },
     "first start in 7+ days": {
-     "team_games": 1195,
-     "no_goal_5": 0.6728
+     "team_games": 1199,
+     "no_goal_5": 0.6722
     }
    },
    "home_arena": {
     "arenas": 32,
-    "observed_sd_pts": 4.54,
-    "expected_sd_if_no_effect_pts": 4.78,
+    "observed_sd_pts": 4.62,
+    "expected_sd_if_no_effect_pts": 4.77,
     "extremes": {
      "PIT": 0.5306,
      "COL": 0.6105,
+     "BUF": 0.6211,
      "CHI": 0.6224,
-     "BUF": 0.6277,
      "LAK": 0.6289,
      "STL": 0.63,
      "NSH": 0.6327,
+     "TBL": 0.6327,
      "DAL": 0.6364,
-     "TBL": 0.6392,
      "BOS": 0.64,
      "TOR": 0.64,
-     "MTL": 0.6465,
+     "MTL": 0.65,
+     "VAN": 0.6531,
      "WSH": 0.6531,
      "ANA": 0.6531,
      "VGK": 0.6566,
      "NYR": 0.6566,
      "MIN": 0.6596,
-     "VAN": 0.6598,
      "CAR": 0.6598,
      "NJD": 0.6667,
-     "CBJ": 0.6667,
-     "SEA": 0.6735,
-     "UTA": 0.6737,
+     "SEA": 0.6667,
+     "CBJ": 0.6701,
+     "UTA": 0.6771,
      "DET": 0.6837,
-     "OTT": 0.6939,
-     "WPG": 0.7143,
+     "OTT": 0.697,
+     "WPG": 0.7172,
      "PHI": 0.7216,
-     "NYI": 0.7245,
-     "FLA": 0.734,
+     "NYI": 0.7273,
      "CGY": 0.7347,
+     "FLA": 0.7368,
      "SJS": 0.7449,
      "EDM": 0.7551
     }
@@ -6714,17 +6758,17 @@
   },
   "context_effects": {
    "b2b_off": 0.9225,
-   "b2b_def": 1.0325,
-   "long_travel_def": 0.9954,
-   "tz_shift_def": 1.0174,
+   "b2b_def": 1.0324,
+   "long_travel_def": 0.9951,
+   "tz_shift_def": 1.0176,
    "three_in_four_def": 1.0138,
-   "mutual_fatigue_early": 0.9422
+   "mutual_fatigue_early": 0.9426
   },
   "context_samples": {
    "b2b_off": 957,
    "b2b_def": 957,
-   "long_travel_def": 1172,
-   "tz_shift_def": 577,
+   "long_travel_def": 1177,
+   "tz_shift_def": 578,
    "three_in_four_def": 1175,
    "mutual_fatigue_early": 271
   },
@@ -6740,14 +6784,21 @@
    "play_by_play": "sportsdataverse nightly release of the NHL play-by-play feed (shots, goals, penalties, timestamps, strength, starters)",
    "schedule": "NHL API schedule (rest, travel and time zones derived from it)",
    "goalies": "DailyFaceoff starting-goalies page, parsed with the reporter and time of each confirmation",
-   "data_through": "2026-12-09"
+   "data_through": "2026-12-10"
   }
  },
  "changes": {
-  "since": "2026-12-10 22:00 UTC",
-  "items": [],
+  "since": "2026-12-10 22:35 UTC",
+  "items": [
+   {
+    "game_id": 2026020510,
+    "game": "NYR @ DET",
+    "kind": "goalie",
+    "text": "NYR goalie now Joonas Korpisalo (unconfirmed), was Dylan Garand (unconfirmed)"
+   }
+  ],
   "first_build": false,
   "data_through_before": "2026-12-09",
-  "data_through_after": "2026-12-09"
+  "data_through_after": "2026-12-10"
  }
 }
