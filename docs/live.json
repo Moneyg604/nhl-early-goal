@@ -1,15 +1,15 @@
 {
  "date": "2026-12-11",
- "updated_utc": "2026-12-12 02:45 UTC",
- "updated_et": "9:45 PM ET",
+ "updated_utc": "2026-12-12 02:50 UTC",
+ "updated_et": "9:50 PM ET",
  "games": {
   "2026020510": {
-   "state": "OVER",
+   "state": "FINAL",
    "live": false,
-   "final": false,
+   "final": true,
    "period": 4,
    "time_remaining": "03:35",
-   "elapsed_min": 59.35,
+   "elapsed_min": 60.0,
    "home": "DET",
    "away": "NYR",
    "home_score": 4,
@@ -18,7 +18,7 @@
    "p1_done": true,
    "p1_home": 0,
    "p1_away": 3,
-   "ended_in": null,
+   "ended_in": "OT",
    "goals": [
     {
      "period": 1,
@@ -107,21 +107,21 @@
    ]
   },
   "2026020512": {
-   "state": "CRIT",
-   "live": true,
-   "final": false,
+   "state": "FINAL",
+   "live": false,
+   "final": true,
    "period": 4,
-   "time_remaining": "04:51",
+   "time_remaining": "04:04",
    "elapsed_min": 60.0,
    "home": "CAR",
    "away": "NYI",
-   "home_score": 2,
+   "home_score": 3,
    "away_score": 2,
    "first_goal_min": 1.517,
    "p1_done": true,
    "p1_home": 1,
    "p1_away": 1,
-   "ended_in": null,
+   "ended_in": "OT",
    "goals": [
     {
      "period": 1,
@@ -141,6 +141,11 @@
     {
      "period": 3,
      "minute": 41.467,
+     "team": "CAR"
+    },
+    {
+     "period": 4,
+     "minute": 60.933,
      "team": "CAR"
     }
    ]
