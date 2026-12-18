@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_utc": "2026-12-18 16:00 UTC",
+ "generated_utc": "2026-12-18 18:44 UTC",
  "model_version": "0.5.0",
  "meta": {
   "sims": 100000,
@@ -911,8 +911,8 @@
   "prior_season_games": 2624,
   "slate_offset_days": 2,
   "built_for": "2026-12-18",
-  "goalie_source": "usage heuristic for the rest",
-  "dfo_teams": 0
+  "goalie_source": "dailyfaceoff + usage heuristic for the rest",
+  "dfo_teams": 18
  },
  "league": {
   "games_in_profile": 3182,
@@ -942,84 +942,84 @@
   }
  },
  "pick_of_day": {
-  "matchup": "TBL @ DET",
+  "matchup": "DAL @ WPG",
   "market": "Under 0.5 goals, first 5:00",
-  "p": 0.6885,
-  "fair": 1.452,
+  "p": 0.6848,
+  "fair": 1.46,
   "tier": "B",
-  "game_id": 2026020578,
+  "game_id": 2026020580,
   "runner_up": {
-   "matchup": "DAL @ WPG",
-   "p": 0.6845,
+   "matchup": "TBL @ DET",
+   "p": 0.6811,
    "tier": "B"
   }
  },
  "top": {
   "u05_first5": [
    {
-    "matchup": "TBL @ DET",
-    "pick": null,
-    "p": 0.6885,
-    "tier": "B",
-    "game_id": 2026020578
-   },
-   {
     "matchup": "DAL @ WPG",
     "pick": null,
-    "p": 0.6845,
+    "p": 0.6848,
     "tier": "B",
     "game_id": 2026020580
    },
    {
-    "matchup": "NYR @ NYI",
+    "matchup": "TBL @ DET",
     "pick": null,
-    "p": 0.683,
+    "p": 0.6811,
     "tier": "B",
-    "game_id": 2026020582
+    "game_id": 2026020578
+   },
+   {
+    "matchup": "OTT @ CHI",
+    "pick": null,
+    "p": 0.6798,
+    "tier": "B",
+    "game_id": 2026020577
    }
   ],
   "u05_first10": [
    {
-    "matchup": "TBL @ DET",
-    "pick": null,
-    "p": 0.4536,
-    "tier": "B",
-    "game_id": 2026020578
-   },
-   {
     "matchup": "DAL @ WPG",
     "pick": null,
-    "p": 0.4502,
+    "p": 0.4484,
     "tier": "B",
     "game_id": 2026020580
    },
    {
-    "matchup": "NYR @ NYI",
+    "matchup": "TBL @ DET",
     "pick": null,
     "p": 0.445,
     "tier": "B",
-    "game_id": 2026020582
+    "game_id": 2026020578
+   },
+   {
+    "matchup": "OTT @ CHI",
+    "pick": null,
+    "p": 0.4403,
+    "tier": "B",
+    "game_id": 2026020577
    }
   ],
   "fg_over45": [
    {
     "matchup": "SEA @ COL",
     "pick": null,
-    "p": 0.8155,
+    "p": 0.8169,
     "tier": "B",
     "game_id": 2026020584
    },
    {
     "matchup": "ANA @ EDM",
     "pick": null,
-    "p": 0.8058,
+    "p": 0.8009,
     "tier": "B",
     "game_id": 2026020583
    },
    {
     "matchup": "LAK @ BUF",
     "pick": null,
-    "p": 0.7636,
+    "p": 0.7673,
     "tier": "B",
     "game_id": 2026020579
    }
@@ -1028,7 +1028,7 @@
    {
     "matchup": "SEA @ COL",
     "pick": "COL",
-    "p": 0.892,
+    "p": 0.8918,
     "tier": "B",
     "game_id": 2026020584,
     "market": "home_over15"
@@ -1036,62 +1036,62 @@
    {
     "matchup": "LAK @ BUF",
     "pick": "BUF",
-    "p": 0.8472,
+    "p": 0.8474,
     "tier": "B",
     "game_id": 2026020579,
     "market": "home_over15"
    },
    {
-    "matchup": "ANA @ EDM",
-    "pick": "EDM",
-    "p": 0.8366,
+    "matchup": "OTT @ CHI",
+    "pick": "OTT",
+    "p": 0.837,
     "tier": "B",
-    "game_id": 2026020583,
-    "market": "home_over15"
+    "game_id": 2026020577,
+    "market": "away_over15"
    }
   ],
   "p1_under25": [
    {
-    "matchup": "TBL @ DET",
-    "pick": null,
-    "p": 0.7599,
-    "tier": "B",
-    "game_id": 2026020578
-   },
-   {
     "matchup": "DAL @ WPG",
     "pick": null,
-    "p": 0.7595,
+    "p": 0.7628,
     "tier": "B",
     "game_id": 2026020580
    },
    {
     "matchup": "OTT @ CHI",
     "pick": null,
-    "p": 0.7572,
+    "p": 0.7567,
     "tier": "B",
     "game_id": 2026020577
+   },
+   {
+    "matchup": "NYR @ NYI",
+    "pick": null,
+    "p": 0.7556,
+    "tier": "B",
+    "game_id": 2026020582
    }
   ],
   "p1_plus05": [
    {
     "matchup": "SEA @ COL",
     "pick": "COL",
-    "p": 0.7404,
+    "p": 0.738,
     "tier": "B",
     "game_id": 2026020584
    },
    {
     "matchup": "OTT @ CHI",
     "pick": "OTT",
-    "p": 0.7221,
+    "p": 0.7265,
     "tier": "B",
     "game_id": 2026020577
    },
    {
     "matchup": "LAK @ BUF",
     "pick": "BUF",
-    "p": 0.7149,
+    "p": 0.7115,
     "tier": "B",
     "game_id": 2026020579
    }
@@ -1100,21 +1100,21 @@
    {
     "matchup": "SEA @ COL",
     "pick": "COL",
-    "p": 0.4282,
+    "p": 0.4284,
     "tier": "B",
     "game_id": 2026020584
    },
    {
     "matchup": "OTT @ CHI",
     "pick": "OTT",
-    "p": 0.3883,
+    "p": 0.388,
     "tier": "B",
     "game_id": 2026020577
    },
    {
     "matchup": "LAK @ BUF",
     "pick": "BUF",
-    "p": 0.3816,
+    "p": 0.3785,
     "tier": "B",
     "game_id": 2026020579
    }
@@ -1123,21 +1123,21 @@
    {
     "matchup": "SEA @ COL",
     "pick": "COL",
-    "p": 0.4282,
+    "p": 0.4284,
     "tier": "B",
     "game_id": 2026020584
    },
    {
     "matchup": "OTT @ CHI",
     "pick": "OTT",
-    "p": 0.3883,
+    "p": 0.388,
     "tier": "B",
     "game_id": 2026020577
    },
    {
     "matchup": "LAK @ BUF",
     "pick": "BUF",
-    "p": 0.3816,
+    "p": 0.3785,
     "tier": "B",
     "game_id": 2026020579
    }
@@ -1146,44 +1146,44 @@
    {
     "matchup": "SEA @ COL",
     "pick": "COL",
-    "p": 0.6641,
+    "p": 0.6686,
     "tier": "B",
     "game_id": 2026020584
    },
    {
-    "matchup": "LAK @ BUF",
-    "pick": "BUF",
-    "p": 0.6111,
-    "tier": "B",
-    "game_id": 2026020579
-   },
-   {
     "matchup": "OTT @ CHI",
     "pick": "OTT",
-    "p": 0.6106,
+    "p": 0.6094,
     "tier": "B",
     "game_id": 2026020577
+   },
+   {
+    "matchup": "LAK @ BUF",
+    "pick": "BUF",
+    "p": 0.6069,
+    "tier": "B",
+    "game_id": 2026020579
    }
   ],
   "fg_spread": [
    {
     "matchup": "SEA @ COL",
     "pick": "COL",
-    "p": 0.4598,
+    "p": 0.4614,
     "tier": "B",
     "game_id": 2026020584
    },
    {
     "matchup": "LAK @ BUF",
     "pick": "BUF",
-    "p": 0.3969,
+    "p": 0.3904,
     "tier": "B",
     "game_id": 2026020579
    },
    {
     "matchup": "OTT @ CHI",
     "pick": "OTT",
-    "p": 0.392,
+    "p": 0.3888,
     "tier": "B",
     "game_id": 2026020577
    }
@@ -1199,8 +1199,8 @@
    "time_et": "1:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "PHI goalie projected",
-    "BOS goalie projected"
+    "PHI goalie unconfirmed",
+    "BOS goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
@@ -1209,74 +1209,74 @@
     },
     "o05_first5": {
      "p": 0.329,
-     "fair": 3.04
+     "fair": 3.039
     },
     "u05_first10": {
-     "p": 0.431,
-     "fair": 2.32
+     "p": 0.4298,
+     "fair": 2.327
     },
     "o05_first10": {
-     "p": 0.569,
-     "fair": 1.758
+     "p": 0.5702,
+     "fair": 1.754
     },
     "p1_minus05": {
-     "pick": "BOS",
-     "p": 0.3316,
-     "fair": 3.015
+     "pick": "PHI",
+     "p": 0.3333,
+     "fair": 3.0
     },
     "p1_plus05": {
-     "pick": "BOS",
+     "pick": "PHI",
      "p": 0.669,
      "fair": 1.495
     },
     "p1_ml": {
-     "pick": "BOS",
-     "p": 0.3316,
-     "fair": 3.015,
-     "home": 0.3316,
-     "tie": 0.3374,
-     "away": 0.331
+     "pick": "PHI",
+     "p": 0.3333,
+     "fair": 3.0,
+     "home": 0.331,
+     "tie": 0.3357,
+     "away": 0.3333
     },
     "fg_ml": {
      "pick": "PHI",
-     "p": 0.5227,
-     "fair": 1.913,
-     "home": 0.4773,
-     "away": 0.5227,
+     "p": 0.5225,
+     "fair": 1.914,
+     "home": 0.4775,
+     "away": 0.5225,
      "home_reg": 0.3889,
-     "away_reg": 0.4319,
-     "reg_tie": 0.1792
+     "away_reg": 0.432,
+     "reg_tie": 0.1791
     },
     "fg_spread": {
      "pick": "PHI",
      "line": -1.5,
-     "p": 0.3149,
-     "fair": 3.176,
+     "p": 0.3148,
+     "fair": 3.177,
      "plus_pick": "PHI",
-     "plus_p": 0.7215
+     "plus_p": 0.7207
     },
     "fg_total": {
-     "mean": 5.993,
-     "over55": 0.5271,
-     "over65": 0.4133
+     "mean": 5.998,
+     "over55": 0.5289,
+     "over65": 0.4131
     },
     "fg_over45": {
-     "p": 0.7463,
-     "fair": 1.34
+     "p": 0.7493,
+     "fair": 1.335
     },
     "home_over15": {
      "pick": "BOS",
-     "p": 0.777,
-     "fair": 1.287
+     "p": 0.7777,
+     "fair": 1.286
     },
     "away_over15": {
      "pick": "PHI",
-     "p": 0.8018,
-     "fair": 1.247
+     "p": 0.8013,
+     "fair": 1.248
     },
     "p1_under25": {
-     "p": 0.7486,
-     "fair": 1.336
+     "p": 0.7469,
+     "fair": 1.339
     }
    },
    "analytic": {
@@ -1302,32 +1302,32 @@
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.0621,
-    0.0719,
-    0.0668,
-    0.0673,
-    0.0609,
-    0.0575,
-    0.052,
-    0.0475,
-    0.0432,
-    0.0397
+    0.0616,
+    0.0714,
+    0.0666,
+    0.0684,
+    0.0611,
+    0.058,
+    0.0518,
+    0.0481,
+    0.044,
+    0.0393
    ],
    "p1": {
-    "home": 0.3316,
-    "tie": 0.3374,
-    "away": 0.331,
+    "home": 0.331,
+    "tie": 0.3357,
+    "away": 0.3333,
     "total_dist": [
-     0.1773,
-     0.3075,
-     0.2638,
-     0.2514
+     0.1763,
+     0.3044,
+     0.2661,
+     0.2531
     ],
-    "mean_total": 1.729
+    "mean_total": 1.741
    },
    "projected": {
     "home": 2.93,
-    "away": 3.07,
+    "away": 3.06,
     "median": [
      3,
      3
@@ -1337,9 +1337,9 @@
     "home": {
      "name": "Jeremy Swayman",
      "id": 8480280,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (25 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.8966,
      "sv_shrunk": 0.8957,
      "sv_last5": 0.8309,
@@ -1352,9 +1352,9 @@
     "away": {
      "name": "Joseph Woll",
      "id": 8479361,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (21 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.9006,
      "sv_shrunk": 0.897,
      "sv_last5": 0.9167,
@@ -1517,9 +1517,9 @@
      "faces_goalie": {
       "name": "Joseph Woll",
       "id": 8479361,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (21 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.9006,
       "sv_shrunk": 0.897,
       "sv_last5": 0.9167,
@@ -1536,7 +1536,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1536 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1536 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -1708,9 +1708,9 @@
      "faces_goalie": {
       "name": "Jeremy Swayman",
       "id": 8480280,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (25 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.8966,
       "sv_shrunk": 0.8957,
       "sv_last5": 0.8309,
@@ -1727,7 +1727,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1912 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1912 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -2484,84 +2484,84 @@
    "time_et": "8:00 AM ET",
    "tier": "B",
    "tier_reasons": [
-    "OTT goalie projected",
-    "CHI goalie projected"
+    "OTT goalie unconfirmed",
+    "CHI goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6789,
-     "fair": 1.473
+     "p": 0.6798,
+     "fair": 1.471
     },
     "o05_first5": {
-     "p": 0.3211,
-     "fair": 3.114
+     "p": 0.3202,
+     "fair": 3.124
     },
     "u05_first10": {
-     "p": 0.4416,
-     "fair": 2.265
+     "p": 0.4403,
+     "fair": 2.271
     },
     "o05_first10": {
-     "p": 0.5584,
-     "fair": 1.791
+     "p": 0.5597,
+     "fair": 1.787
     },
     "p1_minus05": {
      "pick": "OTT",
-     "p": 0.3883,
-     "fair": 2.575
+     "p": 0.388,
+     "fair": 2.577
     },
     "p1_plus05": {
      "pick": "OTT",
-     "p": 0.7221,
-     "fair": 1.385
+     "p": 0.7265,
+     "fair": 1.377
     },
     "p1_ml": {
      "pick": "OTT",
-     "p": 0.3883,
-     "fair": 2.575,
-     "home": 0.2779,
-     "tie": 0.3338,
-     "away": 0.3883
+     "p": 0.388,
+     "fair": 2.577,
+     "home": 0.2735,
+     "tie": 0.3385,
+     "away": 0.388
     },
     "fg_ml": {
      "pick": "OTT",
-     "p": 0.6106,
-     "fair": 1.638,
-     "home": 0.3894,
-     "away": 0.6106,
-     "home_reg": 0.3085,
-     "away_reg": 0.5159,
-     "reg_tie": 0.1756
+     "p": 0.6094,
+     "fair": 1.641,
+     "home": 0.3906,
+     "away": 0.6094,
+     "home_reg": 0.31,
+     "away_reg": 0.5137,
+     "reg_tie": 0.1763
     },
     "fg_spread": {
      "pick": "OTT",
      "line": -1.5,
-     "p": 0.392,
-     "fair": 2.551,
+     "p": 0.3888,
+     "fair": 2.572,
      "plus_pick": "OTT",
-     "plus_p": 0.7895
+     "plus_p": 0.7885
     },
     "fg_total": {
-     "mean": 5.921,
-     "over55": 0.5143,
-     "over65": 0.3976
+     "mean": 5.936,
+     "over55": 0.5169,
+     "over65": 0.4005
     },
     "fg_over45": {
-     "p": 0.7368,
-     "fair": 1.357
+     "p": 0.741,
+     "fair": 1.35
     },
     "home_over15": {
      "pick": "CHI",
-     "p": 0.7231,
-     "fair": 1.383
+     "p": 0.725,
+     "fair": 1.379
     },
     "away_over15": {
      "pick": "OTT",
-     "p": 0.8352,
-     "fair": 1.197
+     "p": 0.837,
+     "fair": 1.195
     },
     "p1_under25": {
-     "p": 0.7572,
-     "fair": 1.321
+     "p": 0.7567,
+     "fair": 1.322
     }
    },
    "analytic": {
@@ -2587,31 +2587,31 @@
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.0605,
-    0.0703,
-    0.0641,
-    0.0653,
-    0.0609,
-    0.0557,
+    0.0592,
+    0.0711,
+    0.0646,
+    0.065,
+    0.0601,
+    0.0577,
     0.051,
-    0.0471,
-    0.0439,
-    0.0396
+    0.0484,
+    0.0428,
+    0.0397
    ],
    "p1": {
-    "home": 0.2779,
-    "tie": 0.3338,
-    "away": 0.3883,
+    "home": 0.2735,
+    "tie": 0.3385,
+    "away": 0.388,
     "total_dist": [
-     0.1813,
-     0.3133,
-     0.2625,
-     0.2428
+     0.1824,
+     0.3101,
+     0.2641,
+     0.2434
     ],
-    "mean_total": 1.698
+    "mean_total": 1.702
    },
    "projected": {
-    "home": 2.62,
+    "home": 2.63,
     "away": 3.3,
     "median": [
      2,
@@ -2622,9 +2622,9 @@
     "home": {
      "name": "Spencer Knight",
      "id": 8481519,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (26 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.8952,
      "sv_shrunk": 0.8952,
      "sv_last5": 0.8182,
@@ -2637,9 +2637,9 @@
     "away": {
      "name": "Linus Ullmark",
      "id": 8476999,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (21 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.9101,
      "sv_shrunk": 0.9,
      "sv_last5": 0.9364,
@@ -2800,9 +2800,9 @@
      "faces_goalie": {
       "name": "Linus Ullmark",
       "id": 8476999,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (21 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.9101,
       "sv_shrunk": 0.9,
       "sv_last5": 0.9364,
@@ -2819,7 +2819,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1434 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1434 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -2988,9 +2988,9 @@
      "faces_goalie": {
       "name": "Spencer Knight",
       "id": 8481519,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (26 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.8952,
       "sv_shrunk": 0.8952,
       "sv_last5": 0.8182,
@@ -3007,7 +3007,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1834 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1834 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -3694,8 +3694,8 @@
      }
     }
    },
-   "rank_u05_first5": 4,
-   "rank_u05_first10": 4
+   "rank_u05_first5": 3,
+   "rank_u05_first10": 3
   },
   {
    "game_id": 2026020578,
@@ -3706,135 +3706,135 @@
    "time_et": "5:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "TBL goalie projected",
-    "DET goalie projected"
+    "TBL goalie unconfirmed",
+    "DET goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6885,
-     "fair": 1.452
+     "p": 0.6811,
+     "fair": 1.468
     },
     "o05_first5": {
-     "p": 0.3115,
-     "fair": 3.21
+     "p": 0.3189,
+     "fair": 3.136
     },
     "u05_first10": {
-     "p": 0.4536,
-     "fair": 2.204
+     "p": 0.445,
+     "fair": 2.247
     },
     "o05_first10": {
-     "p": 0.5464,
-     "fair": 1.83
+     "p": 0.555,
+     "fair": 1.802
     },
     "p1_minus05": {
      "pick": "TBL",
-     "p": 0.3514,
-     "fair": 2.845
+     "p": 0.3389,
+     "fair": 2.951
     },
     "p1_plus05": {
      "pick": "TBL",
-     "p": 0.6929,
-     "fair": 1.443
+     "p": 0.6773,
+     "fair": 1.477
     },
     "p1_ml": {
      "pick": "TBL",
-     "p": 0.3514,
-     "fair": 2.845,
-     "home": 0.3071,
-     "tie": 0.3414,
-     "away": 0.3514
+     "p": 0.3389,
+     "fair": 2.951,
+     "home": 0.3227,
+     "tie": 0.3384,
+     "away": 0.3389
     },
     "fg_ml": {
-     "pick": "TBL",
-     "p": 0.5239,
-     "fair": 1.909,
-     "home": 0.4761,
-     "away": 0.5239,
-     "home_reg": 0.3896,
-     "away_reg": 0.431,
-     "reg_tie": 0.1794
+     "pick": "DET",
+     "p": 0.5029,
+     "fair": 1.989,
+     "home": 0.5029,
+     "away": 0.4971,
+     "home_reg": 0.4158,
+     "away_reg": 0.4073,
+     "reg_tie": 0.1768
     },
     "fg_spread": {
-     "pick": "TBL",
+     "pick": "DET",
      "line": -1.5,
-     "p": 0.3153,
-     "fair": 3.172,
-     "plus_pick": "TBL",
-     "plus_p": 0.7199
+     "p": 0.3027,
+     "fair": 3.304,
+     "plus_pick": "DET",
+     "plus_p": 0.7051
     },
     "fg_total": {
-     "mean": 5.94,
-     "over55": 0.5179,
-     "over65": 0.4039
+     "mean": 6.071,
+     "over55": 0.5426,
+     "over65": 0.4274
     },
     "fg_over45": {
-     "p": 0.7408,
-     "fair": 1.35
+     "p": 0.7567,
+     "fair": 1.321
     },
     "home_over15": {
      "pick": "DET",
-     "p": 0.7744,
-     "fair": 1.291
+     "p": 0.7966,
+     "fair": 1.255
     },
     "away_over15": {
      "pick": "TBL",
-     "p": 0.7945,
-     "fair": 1.259
+     "p": 0.7921,
+     "fair": 1.263
     },
     "p1_under25": {
-     "p": 0.7599,
-     "fair": 1.316
+     "p": 0.751,
+     "fair": 1.332
     }
    },
    "analytic": {
-    "u05_first5": 0.6893,
-    "u05_first10": 0.4545
+    "u05_first5": 0.6835,
+    "u05_first10": 0.4465
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6893,
-     "lo": 0.6455,
-     "hi": 0.7331,
-     "se_log_hazard": 0.1038
+     "p": 0.6835,
+     "lo": 0.6402,
+     "hi": 0.7269,
+     "se_log_hazard": 0.1013
     },
     "first10": {
-     "p": 0.4545,
-     "lo": 0.3934,
-     "hi": 0.5157,
-     "se_log_hazard": 0.1038
+     "p": 0.4465,
+     "lo": 0.3865,
+     "hi": 0.5065,
+     "se_log_hazard": 0.1013
     }
    },
    "mc_se": {
-    "first5": 0.00146,
+    "first5": 0.00147,
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.058,
-    0.0672,
-    0.0637,
-    0.0642,
-    0.0584,
-    0.0554,
-    0.0511,
-    0.0466,
-    0.0432,
-    0.0386
+    0.0587,
+    0.0684,
+    0.0658,
+    0.0658,
+    0.0602,
+    0.0551,
+    0.0516,
+    0.0465,
+    0.0429,
+    0.0401
    ],
    "p1": {
-    "home": 0.3071,
-    "tie": 0.3414,
-    "away": 0.3514,
+    "home": 0.3227,
+    "tie": 0.3384,
+    "away": 0.3389,
     "total_dist": [
-     0.186,
-     0.3115,
-     0.2624,
-     0.2401
+     0.1796,
+     0.3072,
+     0.2643,
+     0.249
     ],
-    "mean_total": 1.686
+    "mean_total": 1.722
    },
    "projected": {
-    "home": 2.9,
-    "away": 3.04,
+    "home": 3.05,
+    "away": 3.02,
     "median": [
      3,
      3
@@ -3842,34 +3842,34 @@
    },
    "goalies": {
     "home": {
-     "name": "John Gibson",
-     "id": 8476434,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (17 starts this season)",
-     "sv_raw": 0.8924,
-     "sv_shrunk": 0.8943,
-     "sv_last5": 0.8532,
-     "e10_sv_raw": 0.9114,
-     "starts_cur": 17,
-     "shots_weighted": 1380,
-     "xg_ratio": 0.991,
-     "gsax_per_60": 0.05
+     "name": "Daniil Tarasov",
+     "id": 8480193,
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
+     "sv_raw": 0.8933,
+     "sv_shrunk": 0.8947,
+     "sv_last5": 0.7957,
+     "e10_sv_raw": 0.9153,
+     "starts_cur": 14,
+     "shots_weighted": 1000,
+     "xg_ratio": 1.0,
+     "gsax_per_60": -0.0
     },
     "away": {
-     "name": "Andrei Vasilevskiy",
-     "id": 8476883,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (25 starts this season)",
-     "sv_raw": 0.9089,
-     "sv_shrunk": 0.9003,
-     "sv_last5": 0.8696,
-     "e10_sv_raw": 0.9134,
-     "starts_cur": 25,
-     "shots_weighted": 1800,
-     "xg_ratio": 0.937,
-     "gsax_per_60": 0.32
+     "name": "Dennis Hildeby",
+     "id": 8483710,
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
+     "sv_raw": 0.8941,
+     "sv_shrunk": 0.895,
+     "sv_last5": 0.8571,
+     "e10_sv_raw": 0.8782,
+     "starts_cur": 9,
+     "shots_weighted": 564,
+     "xg_ratio": 1.011,
+     "gsax_per_60": -0.11
     }
    },
    "sides": {
@@ -4012,8 +4012,8 @@
       "opp_def_shot_early": 0.969,
       "opp_def_shot_full": 0.9662,
       "finish": 0.9372,
-      "opp_goalie": 0.9555,
-      "opp_goalie_sv_shrunk": 0.9003,
+      "opp_goalie": 1.0067,
+      "opp_goalie_sv_shrunk": 0.895,
       "context_total": 1.0538,
       "early_context_total": 0.9442
      },
@@ -4025,19 +4025,19 @@
       "both teams on a back-to-back / 3-in-4 (first 10 min)": 0.9442
      },
      "faces_goalie": {
-      "name": "Andrei Vasilevskiy",
-      "id": 8476883,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (25 starts this season)",
-      "sv_raw": 0.9089,
-      "sv_shrunk": 0.9003,
-      "sv_last5": 0.8696,
-      "e10_sv_raw": 0.9134,
-      "starts_cur": 25,
-      "shots_weighted": 1800,
-      "xg_ratio": 0.937,
-      "gsax_per_60": 0.32
+      "name": "Dennis Hildeby",
+      "id": 8483710,
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
+      "sv_raw": 0.8941,
+      "sv_shrunk": 0.895,
+      "sv_last5": 0.8571,
+      "e10_sv_raw": 0.8782,
+      "starts_cur": 9,
+      "shots_weighted": 564,
+      "xg_ratio": 1.011,
+      "gsax_per_60": -0.11
      },
      "labels": {
       "team_profile": {
@@ -4046,7 +4046,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1800 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (564 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -4054,16 +4054,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.02739,
-      0.03456,
-      0.03456,
-      0.03775,
-      0.03775,
-      0.03851,
-      0.03851,
-      0.03851,
-      0.03851,
-      0.03851
+      0.02886,
+      0.03641,
+      0.03641,
+      0.03978,
+      0.03978,
+      0.04057,
+      0.04057,
+      0.04057,
+      0.04057,
+      0.04057
      ]
     },
     "away": {
@@ -4205,8 +4205,8 @@
       "opp_def_shot_early": 0.9962,
       "opp_def_shot_full": 0.9834,
       "finish": 1.0448,
-      "opp_goalie": 1.0135,
-      "opp_goalie_sv_shrunk": 0.8943,
+      "opp_goalie": 1.0095,
+      "opp_goalie_sv_shrunk": 0.8947,
       "context_total": 0.9387,
       "early_context_total": 0.9442
      },
@@ -4218,19 +4218,19 @@
       "both teams on a back-to-back / 3-in-4 (first 10 min)": 0.9442
      },
      "faces_goalie": {
-      "name": "John Gibson",
-      "id": 8476434,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (17 starts this season)",
-      "sv_raw": 0.8924,
-      "sv_shrunk": 0.8943,
-      "sv_last5": 0.8532,
-      "e10_sv_raw": 0.9114,
-      "starts_cur": 17,
-      "shots_weighted": 1380,
-      "xg_ratio": 0.991,
-      "gsax_per_60": 0.05
+      "name": "Daniil Tarasov",
+      "id": 8480193,
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
+      "sv_raw": 0.8933,
+      "sv_shrunk": 0.8947,
+      "sv_last5": 0.7957,
+      "e10_sv_raw": 0.9153,
+      "starts_cur": 14,
+      "shots_weighted": 1000,
+      "xg_ratio": 1.0,
+      "gsax_per_60": -0.0
      },
      "labels": {
       "team_profile": {
@@ -4239,7 +4239,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1380 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1000 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -4247,16 +4247,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03185,
-      0.04018,
-      0.04018,
-      0.04389,
-      0.04389,
-      0.04477,
-      0.04477,
-      0.04477,
-      0.04477,
-      0.04477
+      0.03173,
+      0.04003,
+      0.04003,
+      0.04372,
+      0.04372,
+      0.0446,
+      0.0446,
+      0.0446,
+      0.0446,
+      0.0446
      ]
     }
    },
@@ -4646,33 +4646,33 @@
     },
     "goalie_workload": {
      "home": {
-      "starts_on_record": 102,
-      "last_start": "2026-12-05",
-      "days_since_last_start": 15,
+      "starts_on_record": 64,
+      "last_start": "2026-12-12",
+      "days_since_last_start": 8,
       "started_last_night": false,
-      "shots_faced_last_start": 20,
-      "goals_against_last_start": 5,
+      "shots_faced_last_start": 16,
+      "goals_against_last_start": 4,
       "consecutive_team_starts": 0,
       "starts_last_7_days": 0,
       "shots_faced_last_3": [
-       18,
-       21,
-       20
+       16,
+       20,
+       16
       ]
      },
      "away": {
-      "starts_on_record": 146,
-      "last_start": "2026-12-15",
-      "days_since_last_start": 5,
+      "starts_on_record": 29,
+      "last_start": "2026-12-17",
+      "days_since_last_start": 3,
       "started_last_night": false,
-      "shots_faced_last_start": 6,
-      "goals_against_last_start": 2,
-      "consecutive_team_starts": 0,
-      "starts_last_7_days": 1,
+      "shots_faced_last_start": 24,
+      "goals_against_last_start": 3,
+      "consecutive_team_starts": 1,
+      "starts_last_7_days": 2,
       "shots_faced_last_3": [
-       30,
-       19,
-       6
+       21,
+       18,
+       24
       ]
      }
     },
@@ -4984,8 +4984,8 @@
      }
     }
    },
-   "rank_u05_first5": 1,
-   "rank_u05_first10": 1
+   "rank_u05_first5": 2,
+   "rank_u05_first10": 2
   },
   {
    "game_id": 2026020579,
@@ -4996,102 +4996,102 @@
    "time_et": "6:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "LAK goalie projected",
-    "BUF goalie projected"
+    "LAK goalie unconfirmed",
+    "BUF goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6687,
-     "fair": 1.495
+     "p": 0.6654,
+     "fair": 1.503
     },
     "o05_first5": {
-     "p": 0.3313,
-     "fair": 3.018
+     "p": 0.3346,
+     "fair": 2.988
     },
     "u05_first10": {
-     "p": 0.427,
-     "fair": 2.342
+     "p": 0.4224,
+     "fair": 2.368
     },
     "o05_first10": {
-     "p": 0.573,
-     "fair": 1.745
+     "p": 0.5776,
+     "fair": 1.731
     },
     "p1_minus05": {
      "pick": "BUF",
-     "p": 0.3816,
-     "fair": 2.621
+     "p": 0.3785,
+     "fair": 2.642
     },
     "p1_plus05": {
      "pick": "BUF",
-     "p": 0.7149,
-     "fair": 1.399
+     "p": 0.7115,
+     "fair": 1.406
     },
     "p1_ml": {
      "pick": "BUF",
-     "p": 0.3816,
-     "fair": 2.621,
-     "home": 0.3816,
-     "tie": 0.3333,
-     "away": 0.2851
+     "p": 0.3785,
+     "fair": 2.642,
+     "home": 0.3785,
+     "tie": 0.333,
+     "away": 0.2885
     },
     "fg_ml": {
      "pick": "BUF",
-     "p": 0.6111,
-     "fair": 1.636,
-     "home": 0.6111,
-     "away": 0.3889,
-     "home_reg": 0.5197,
-     "away_reg": 0.3086,
-     "reg_tie": 0.1718
+     "p": 0.6069,
+     "fair": 1.648,
+     "home": 0.6069,
+     "away": 0.3931,
+     "home_reg": 0.5146,
+     "away_reg": 0.3143,
+     "reg_tie": 0.1711
     },
     "fg_spread": {
      "pick": "BUF",
      "line": -1.5,
-     "p": 0.3969,
-     "fair": 2.519,
+     "p": 0.3904,
+     "fair": 2.561,
      "plus_pick": "BUF",
-     "plus_p": 0.7853
+     "plus_p": 0.7823
     },
     "fg_total": {
-     "mean": 6.124,
-     "over55": 0.5511,
-     "over65": 0.434
+     "mean": 6.158,
+     "over55": 0.5559,
+     "over65": 0.4404
     },
     "fg_over45": {
-     "p": 0.7636,
-     "fair": 1.31
+     "p": 0.7673,
+     "fair": 1.303
     },
     "home_over15": {
      "pick": "BUF",
-     "p": 0.8472,
+     "p": 0.8474,
      "fair": 1.18
     },
     "away_over15": {
      "pick": "LAK",
-     "p": 0.7388,
-     "fair": 1.354
+     "p": 0.7451,
+     "fair": 1.342
     },
     "p1_under25": {
-     "p": 0.7369,
-     "fair": 1.357
+     "p": 0.7358,
+     "fair": 1.359
     }
    },
    "analytic": {
-    "u05_first5": 0.6678,
-    "u05_first10": 0.4249
+    "u05_first5": 0.666,
+    "u05_first10": 0.4226
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6678,
-     "lo": 0.6277,
-     "hi": 0.7078,
-     "se_log_hazard": 0.0903
+     "p": 0.666,
+     "lo": 0.6266,
+     "hi": 0.7055,
+     "se_log_hazard": 0.0885
     },
     "first10": {
-     "p": 0.4249,
-     "lo": 0.3709,
-     "hi": 0.4789,
-     "se_log_hazard": 0.0903
+     "p": 0.4226,
+     "lo": 0.3696,
+     "hi": 0.4756,
+     "se_log_hazard": 0.0885
     }
    },
    "mc_se": {
@@ -5099,32 +5099,32 @@
     "first10": 0.00156
    },
    "first_goal_hist": [
-    0.0634,
-    0.073,
-    0.0665,
-    0.0678,
-    0.0606,
-    0.0578,
-    0.0514,
-    0.0479,
+    0.063,
+    0.0742,
+    0.0672,
+    0.0673,
+    0.0629,
+    0.0567,
+    0.0523,
+    0.0495,
     0.0439,
-    0.0407
+    0.0405
    ],
    "p1": {
-    "home": 0.3816,
-    "tie": 0.3333,
-    "away": 0.2851,
+    "home": 0.3785,
+    "tie": 0.333,
+    "away": 0.2885,
     "total_dist": [
-     0.172,
-     0.3001,
-     0.2648,
-     0.2631
+     0.1707,
+     0.298,
+     0.2671,
+     0.2642
     ],
-    "mean_total": 1.771
+    "mean_total": 1.778
    },
    "projected": {
     "home": 3.41,
-    "away": 2.72,
+    "away": 2.75,
     "median": [
      3,
      3
@@ -5132,26 +5132,26 @@
    },
    "goalies": {
     "home": {
-     "name": "Ukko-Pekka Luukkonen",
-     "id": 8480045,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (19 starts this season)",
-     "sv_raw": 0.8963,
-     "sv_shrunk": 0.8955,
-     "sv_last5": 0.8898,
-     "e10_sv_raw": 0.9176,
-     "starts_cur": 19,
-     "shots_weighted": 1382,
-     "xg_ratio": 0.989,
-     "gsax_per_60": 0.06
+     "name": "Colten Ellis",
+     "id": 8481551,
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
+     "sv_raw": 0.888,
+     "sv_shrunk": 0.8941,
+     "sv_last5": 0.8699,
+     "e10_sv_raw": 0.8791,
+     "starts_cur": 11,
+     "shots_weighted": 523,
+     "xg_ratio": 0.998,
+     "gsax_per_60": 0.02
     },
     "away": {
      "name": "Darcy Kuemper",
      "id": 8475311,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (21 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.8979,
      "sv_shrunk": 0.8961,
      "sv_last5": 0.8797,
@@ -5315,9 +5315,9 @@
      "faces_goalie": {
       "name": "Darcy Kuemper",
       "id": 8475311,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (21 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.8979,
       "sv_shrunk": 0.8961,
       "sv_last5": 0.8797,
@@ -5334,7 +5334,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1524 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1524 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -5493,8 +5493,8 @@
       "opp_def_shot_early": 1.0065,
       "opp_def_shot_full": 1.017,
       "finish": 0.9416,
-      "opp_goalie": 1.0016,
-      "opp_goalie_sv_shrunk": 0.8955,
+      "opp_goalie": 1.0153,
+      "opp_goalie_sv_shrunk": 0.8941,
       "context_total": 0.9226,
       "early_context_total": 1.0
      },
@@ -5503,19 +5503,19 @@
      },
      "early_context_detail": {},
      "faces_goalie": {
-      "name": "Ukko-Pekka Luukkonen",
-      "id": 8480045,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (19 starts this season)",
-      "sv_raw": 0.8963,
-      "sv_shrunk": 0.8955,
-      "sv_last5": 0.8898,
-      "e10_sv_raw": 0.9176,
-      "starts_cur": 19,
-      "shots_weighted": 1382,
-      "xg_ratio": 0.989,
-      "gsax_per_60": 0.06
+      "name": "Colten Ellis",
+      "id": 8481551,
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
+      "sv_raw": 0.888,
+      "sv_shrunk": 0.8941,
+      "sv_last5": 0.8699,
+      "e10_sv_raw": 0.8791,
+      "starts_cur": 11,
+      "shots_weighted": 523,
+      "xg_ratio": 0.998,
+      "gsax_per_60": 0.02
      },
      "labels": {
       "team_profile": {
@@ -5524,7 +5524,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1382 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (523 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -5532,16 +5532,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03006,
-      0.03793,
-      0.03793,
-      0.04143,
-      0.04143,
-      0.04226,
-      0.04226,
-      0.04226,
-      0.04226,
-      0.04226
+      0.03047,
+      0.03845,
+      0.03845,
+      0.042,
+      0.042,
+      0.04284,
+      0.04284,
+      0.04284,
+      0.04284,
+      0.04284
      ]
     }
    },
@@ -5914,18 +5914,18 @@
     },
     "goalie_workload": {
      "home": {
-      "starts_on_record": 108,
-      "last_start": "2026-12-15",
-      "days_since_last_start": 5,
+      "starts_on_record": 25,
+      "last_start": "2026-12-14",
+      "days_since_last_start": 6,
       "started_last_night": false,
-      "shots_faced_last_start": 30,
+      "shots_faced_last_start": 21,
       "goals_against_last_start": 3,
-      "consecutive_team_starts": 1,
+      "consecutive_team_starts": 0,
       "starts_last_7_days": 1,
       "shots_faced_last_3": [
-       21,
-       22,
-       30
+       25,
+       29,
+       21
       ]
      },
      "away": {
@@ -6211,7 +6211,7 @@
      }
     }
    },
-   "rank_u05_first5": 7,
+   "rank_u05_first5": 6,
    "rank_u05_first10": 6
   },
   {
@@ -6223,84 +6223,84 @@
    "time_et": "5:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "DAL goalie projected",
-    "WPG goalie projected"
+    "DAL goalie unconfirmed",
+    "WPG goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6845,
-     "fair": 1.461
+     "p": 0.6848,
+     "fair": 1.46
     },
     "o05_first5": {
-     "p": 0.3155,
-     "fair": 3.169
+     "p": 0.3152,
+     "fair": 3.172
     },
     "u05_first10": {
-     "p": 0.4502,
-     "fair": 2.221
+     "p": 0.4484,
+     "fair": 2.23
     },
     "o05_first10": {
-     "p": 0.5498,
-     "fair": 1.819
+     "p": 0.5516,
+     "fair": 1.813
     },
     "p1_minus05": {
      "pick": "DAL",
-     "p": 0.3469,
-     "fair": 2.883
+     "p": 0.3479,
+     "fair": 2.875
     },
     "p1_plus05": {
      "pick": "DAL",
-     "p": 0.6926,
-     "fair": 1.444
+     "p": 0.6884,
+     "fair": 1.453
     },
     "p1_ml": {
      "pick": "DAL",
-     "p": 0.3469,
-     "fair": 2.883,
-     "home": 0.3074,
-     "tie": 0.3457,
-     "away": 0.3469
+     "p": 0.3479,
+     "fair": 2.875,
+     "home": 0.3116,
+     "tie": 0.3405,
+     "away": 0.3479
     },
     "fg_ml": {
      "pick": "DAL",
-     "p": 0.5309,
-     "fair": 1.884,
-     "home": 0.4692,
-     "away": 0.5309,
-     "home_reg": 0.38,
-     "away_reg": 0.4383,
-     "reg_tie": 0.1816
+     "p": 0.5305,
+     "fair": 1.885,
+     "home": 0.4695,
+     "away": 0.5305,
+     "home_reg": 0.3807,
+     "away_reg": 0.4382,
+     "reg_tie": 0.1811
     },
     "fg_spread": {
      "pick": "DAL",
      "line": -1.5,
-     "p": 0.3188,
-     "fair": 3.137,
+     "p": 0.3189,
+     "fair": 3.136,
      "plus_pick": "DAL",
-     "plus_p": 0.729
+     "plus_p": 0.7288
     },
     "fg_total": {
-     "mean": 5.885,
-     "over55": 0.5073,
-     "over65": 0.393
+     "mean": 5.896,
+     "over55": 0.5107,
+     "over65": 0.3971
     },
     "fg_over45": {
-     "p": 0.7328,
-     "fair": 1.365
+     "p": 0.7348,
+     "fair": 1.361
     },
     "home_over15": {
      "pick": "WPG",
-     "p": 0.7647,
-     "fair": 1.308
+     "p": 0.7659,
+     "fair": 1.306
     },
     "away_over15": {
      "pick": "DAL",
-     "p": 0.7966,
+     "p": 0.7971,
      "fair": 1.255
     },
     "p1_under25": {
-     "p": 0.7595,
-     "fair": 1.317
+     "p": 0.7628,
+     "fair": 1.311
     }
    },
    "analytic": {
@@ -6326,32 +6326,32 @@
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.059,
-    0.0691,
-    0.0641,
-    0.065,
-    0.0582,
-    0.0555,
-    0.0504,
-    0.0458,
-    0.0431,
-    0.0394
+    0.0574,
+    0.0688,
+    0.0645,
+    0.0654,
+    0.0592,
+    0.0563,
+    0.0515,
+    0.0462,
+    0.0433,
+    0.0391
    ],
    "p1": {
-    "home": 0.3074,
-    "tie": 0.3457,
-    "away": 0.3469,
+    "home": 0.3116,
+    "tie": 0.3405,
+    "away": 0.3479,
     "total_dist": [
-     0.1876,
-     0.3096,
-     0.2622,
-     0.2405
+     0.185,
+     0.3141,
+     0.2636,
+     0.2372
     ],
-    "mean_total": 1.685
+    "mean_total": 1.683
    },
    "projected": {
-    "home": 2.85,
-    "away": 3.03,
+    "home": 2.86,
+    "away": 3.04,
     "median": [
      3,
      3
@@ -6361,9 +6361,9 @@
     "home": {
      "name": "Stuart Skinner",
      "id": 8479973,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (23 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.8919,
      "sv_shrunk": 0.894,
      "sv_last5": 0.8955,
@@ -6376,9 +6376,9 @@
     "away": {
      "name": "Jake Oettinger",
      "id": 8479979,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (25 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.9049,
      "sv_shrunk": 0.8987,
      "sv_last5": 0.8932,
@@ -6545,9 +6545,9 @@
      "faces_goalie": {
       "name": "Jake Oettinger",
       "id": 8479979,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (25 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.9049,
       "sv_shrunk": 0.8987,
       "sv_last5": 0.8932,
@@ -6564,7 +6564,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1720 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1720 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -6738,9 +6738,9 @@
      "faces_goalie": {
       "name": "Stuart Skinner",
       "id": 8479973,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (23 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.8919,
       "sv_shrunk": 0.894,
       "sv_last5": 0.8955,
@@ -6757,7 +6757,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1615 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1615 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -7486,8 +7486,8 @@
      }
     }
    },
-   "rank_u05_first5": 2,
-   "rank_u05_first10": 2
+   "rank_u05_first5": 1,
+   "rank_u05_first10": 1
   },
   {
    "game_id": 2026020581,
@@ -7498,102 +7498,102 @@
    "time_et": "7:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "NSH goalie projected",
-    "NJD goalie projected"
+    "NSH goalie unconfirmed",
+    "NJD goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6699,
-     "fair": 1.493
+     "p": 0.6653,
+     "fair": 1.503
     },
     "o05_first5": {
-     "p": 0.3301,
-     "fair": 3.03
+     "p": 0.3347,
+     "fair": 2.988
     },
     "u05_first10": {
-     "p": 0.426,
-     "fair": 2.348
+     "p": 0.4224,
+     "fair": 2.368
     },
     "o05_first10": {
-     "p": 0.574,
-     "fair": 1.742
+     "p": 0.5776,
+     "fair": 1.731
     },
     "p1_minus05": {
      "pick": "NJD",
-     "p": 0.3674,
-     "fair": 2.722
+     "p": 0.3767,
+     "fair": 2.654
     },
     "p1_plus05": {
      "pick": "NJD",
-     "p": 0.7025,
-     "fair": 1.424
+     "p": 0.707,
+     "fair": 1.415
     },
     "p1_ml": {
      "pick": "NJD",
-     "p": 0.3674,
-     "fair": 2.722,
-     "home": 0.3674,
-     "tie": 0.3351,
-     "away": 0.2975
+     "p": 0.3767,
+     "fair": 2.654,
+     "home": 0.3767,
+     "tie": 0.3302,
+     "away": 0.293
     },
     "fg_ml": {
      "pick": "NJD",
-     "p": 0.5428,
-     "fair": 1.842,
-     "home": 0.5428,
-     "away": 0.4572,
-     "home_reg": 0.4503,
-     "away_reg": 0.3735,
-     "reg_tie": 0.1762
+     "p": 0.5597,
+     "fair": 1.787,
+     "home": 0.5597,
+     "away": 0.4403,
+     "home_reg": 0.4666,
+     "away_reg": 0.3586,
+     "reg_tie": 0.1748
     },
     "fg_spread": {
      "pick": "NJD",
      "line": -1.5,
-     "p": 0.3334,
-     "fair": 3.0,
+     "p": 0.3474,
+     "fair": 2.879,
      "plus_pick": "NJD",
-     "plus_p": 0.7347
+     "plus_p": 0.7445
     },
     "fg_total": {
-     "mean": 6.056,
-     "over55": 0.5393,
-     "over65": 0.424
+     "mean": 6.13,
+     "over55": 0.5497,
+     "over65": 0.4346
     },
     "fg_over45": {
-     "p": 0.7542,
-     "fair": 1.326
+     "p": 0.7637,
+     "fair": 1.309
     },
     "home_over15": {
      "pick": "NJD",
-     "p": 0.8132,
-     "fair": 1.23
+     "p": 0.8264,
+     "fair": 1.21
     },
     "away_over15": {
      "pick": "NSH",
-     "p": 0.7729,
-     "fair": 1.294
+     "p": 0.7691,
+     "fair": 1.3
     },
     "p1_under25": {
-     "p": 0.742,
-     "fair": 1.348
+     "p": 0.7358,
+     "fair": 1.359
     }
    },
    "analytic": {
-    "u05_first5": 0.6693,
-    "u05_first10": 0.427
+    "u05_first5": 0.6653,
+    "u05_first10": 0.4216
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6693,
-     "lo": 0.6291,
-     "hi": 0.7094,
-     "se_log_hazard": 0.0909
+     "p": 0.6653,
+     "lo": 0.6254,
+     "hi": 0.7051,
+     "se_log_hazard": 0.0892
     },
     "first10": {
-     "p": 0.427,
-     "lo": 0.3727,
-     "hi": 0.4813,
-     "se_log_hazard": 0.0909
+     "p": 0.4216,
+     "lo": 0.3681,
+     "hi": 0.475,
+     "se_log_hazard": 0.0892
     }
    },
    "mc_se": {
@@ -7601,32 +7601,32 @@
     "first10": 0.00156
    },
    "first_goal_hist": [
-    0.061,
-    0.0716,
-    0.066,
-    0.0691,
-    0.0624,
-    0.0571,
-    0.053,
-    0.0483,
-    0.0449,
-    0.0406
+    0.0641,
+    0.0734,
+    0.0679,
+    0.0683,
+    0.0609,
+    0.0586,
+    0.0519,
+    0.0481,
+    0.0445,
+    0.0399
    ],
    "p1": {
-    "home": 0.3674,
-    "tie": 0.3351,
-    "away": 0.2975,
+    "home": 0.3767,
+    "tie": 0.3302,
+    "away": 0.293,
     "total_dist": [
-     0.1735,
-     0.3012,
-     0.2672,
-     0.258
+     0.1681,
+     0.3002,
+     0.2676,
+     0.2642
     ],
-    "mean_total": 1.757
+    "mean_total": 1.781
    },
    "projected": {
-    "home": 3.16,
-    "away": 2.9,
+    "home": 3.24,
+    "away": 2.89,
     "median": [
      3,
      3
@@ -7636,9 +7636,9 @@
     "home": {
      "name": "Connor Hellebuyck",
      "id": 8476945,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (19 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.9083,
      "sv_shrunk": 0.8999,
      "sv_last5": 0.9174,
@@ -7649,19 +7649,19 @@
      "gsax_per_60": 0.36
     },
     "away": {
-     "name": "Juuse Saros",
-     "id": 8477424,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (25 starts this season)",
-     "sv_raw": 0.8999,
-     "sv_shrunk": 0.8971,
-     "sv_last5": 0.8705,
-     "e10_sv_raw": 0.9013,
-     "starts_cur": 25,
-     "shots_weighted": 2033,
-     "xg_ratio": 1.004,
-     "gsax_per_60": -0.02
+     "name": "Justus Annunen",
+     "id": 8481020,
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
+     "sv_raw": 0.8911,
+     "sv_shrunk": 0.8943,
+     "sv_last5": 0.8841,
+     "e10_sv_raw": 0.9117,
+     "starts_cur": 8,
+     "shots_weighted": 810,
+     "xg_ratio": 1.003,
+     "gsax_per_60": -0.03
     }
    },
    "sides": {
@@ -7804,8 +7804,8 @@
       "opp_def_shot_early": 1.0423,
       "opp_def_shot_full": 1.0326,
       "finish": 0.9782,
-      "opp_goalie": 0.9866,
-      "opp_goalie_sv_shrunk": 0.8971,
+      "opp_goalie": 1.0134,
+      "opp_goalie_sv_shrunk": 0.8943,
       "context_total": 0.9226,
       "early_context_total": 1.0
      },
@@ -7814,19 +7814,19 @@
      },
      "early_context_detail": {},
      "faces_goalie": {
-      "name": "Juuse Saros",
-      "id": 8477424,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (25 starts this season)",
-      "sv_raw": 0.8999,
-      "sv_shrunk": 0.8971,
-      "sv_last5": 0.8705,
-      "e10_sv_raw": 0.9013,
-      "starts_cur": 25,
-      "shots_weighted": 2033,
-      "xg_ratio": 1.004,
-      "gsax_per_60": -0.02
+      "name": "Justus Annunen",
+      "id": 8481020,
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
+      "sv_raw": 0.8911,
+      "sv_shrunk": 0.8943,
+      "sv_last5": 0.8841,
+      "e10_sv_raw": 0.9117,
+      "starts_cur": 8,
+      "shots_weighted": 810,
+      "xg_ratio": 1.003,
+      "gsax_per_60": -0.03
      },
      "labels": {
       "team_profile": {
@@ -7835,7 +7835,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (2033 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (810 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -7843,16 +7843,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03542,
-      0.04469,
-      0.04469,
-      0.04882,
-      0.04882,
-      0.0498,
-      0.0498,
-      0.0498,
-      0.0498,
-      0.0498
+      0.03639,
+      0.04591,
+      0.04591,
+      0.05014,
+      0.05014,
+      0.05115,
+      0.05115,
+      0.05115,
+      0.05115,
+      0.05115
      ]
     },
     "away": {
@@ -8007,9 +8007,9 @@
      "faces_goalie": {
       "name": "Connor Hellebuyck",
       "id": 8476945,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (19 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.9083,
       "sv_shrunk": 0.8999,
       "sv_last5": 0.9174,
@@ -8026,7 +8026,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1706 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1706 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -8414,18 +8414,18 @@
       ]
      },
      "away": {
-      "starts_on_record": 142,
-      "last_start": "2026-12-15",
-      "days_since_last_start": 5,
+      "starts_on_record": 60,
+      "last_start": "2026-12-06",
+      "days_since_last_start": 14,
       "started_last_night": false,
-      "shots_faced_last_start": 27,
-      "goals_against_last_start": 7,
-      "consecutive_team_starts": 4,
-      "starts_last_7_days": 1,
+      "shots_faced_last_start": 25,
+      "goals_against_last_start": 4,
+      "consecutive_team_starts": 0,
+      "starts_last_7_days": 0,
       "shots_faced_last_3": [
-       28,
-       26,
-       27
+       20,
+       34,
+       25
       ]
      }
     },
@@ -8696,7 +8696,7 @@
      }
     }
    },
-   "rank_u05_first5": 6,
+   "rank_u05_first5": 7,
    "rank_u05_first10": 7
   },
   {
@@ -8708,135 +8708,135 @@
    "time_et": "7:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "NYR goalie projected",
-    "NYI goalie projected"
+    "NYR goalie unconfirmed",
+    "NYI goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.683,
-     "fair": 1.464
+     "p": 0.6794,
+     "fair": 1.472
     },
     "o05_first5": {
-     "p": 0.317,
-     "fair": 3.155
+     "p": 0.3206,
+     "fair": 3.12
     },
     "u05_first10": {
-     "p": 0.445,
-     "fair": 2.247
+     "p": 0.4393,
+     "fair": 2.276
     },
     "o05_first10": {
-     "p": 0.555,
-     "fair": 1.802
+     "p": 0.5607,
+     "fair": 1.783
     },
     "p1_minus05": {
      "pick": "NYI",
-     "p": 0.3477,
-     "fair": 2.876
+     "p": 0.3543,
+     "fair": 2.823
     },
     "p1_plus05": {
      "pick": "NYI",
-     "p": 0.6876,
-     "fair": 1.454
+     "p": 0.6927,
+     "fair": 1.444
     },
     "p1_ml": {
      "pick": "NYI",
-     "p": 0.3477,
-     "fair": 2.876,
-     "home": 0.3477,
-     "tie": 0.34,
-     "away": 0.3124
+     "p": 0.3543,
+     "fair": 2.823,
+     "home": 0.3543,
+     "tie": 0.3384,
+     "away": 0.3073
     },
     "fg_ml": {
      "pick": "NYI",
-     "p": 0.5338,
-     "fair": 1.873,
-     "home": 0.5338,
-     "away": 0.4662,
-     "home_reg": 0.4416,
-     "away_reg": 0.3789,
-     "reg_tie": 0.1795
+     "p": 0.542,
+     "fair": 1.845,
+     "home": 0.542,
+     "away": 0.458,
+     "home_reg": 0.4493,
+     "away_reg": 0.3703,
+     "reg_tie": 0.1804
     },
     "fg_spread": {
      "pick": "NYI",
      "line": -1.5,
-     "p": 0.3222,
-     "fair": 3.104,
+     "p": 0.3325,
+     "fair": 3.008,
      "plus_pick": "NYI",
-     "plus_p": 0.7309
+     "plus_p": 0.7373
     },
     "fg_total": {
-     "mean": 5.93,
-     "over55": 0.5158,
-     "over65": 0.4023
+     "mean": 5.961,
+     "over55": 0.5218,
+     "over65": 0.4055
     },
     "fg_over45": {
-     "p": 0.7377,
-     "fair": 1.356
+     "p": 0.7435,
+     "fair": 1.345
     },
     "home_over15": {
      "pick": "NYI",
-     "p": 0.8,
-     "fair": 1.25
+     "p": 0.8068,
+     "fair": 1.24
     },
     "away_over15": {
      "pick": "NYR",
-     "p": 0.7663,
-     "fair": 1.305
+     "p": 0.7645,
+     "fair": 1.308
     },
     "p1_under25": {
-     "p": 0.7557,
+     "p": 0.7556,
      "fair": 1.323
     }
    },
    "analytic": {
-    "u05_first5": 0.6816,
-    "u05_first10": 0.4439
+    "u05_first5": 0.6797,
+    "u05_first10": 0.4412
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6816,
-     "lo": 0.6434,
-     "hi": 0.7199,
-     "se_log_hazard": 0.089
+     "p": 0.6797,
+     "lo": 0.6411,
+     "hi": 0.7184,
+     "se_log_hazard": 0.0895
     },
     "first10": {
-     "p": 0.4439,
-     "lo": 0.3911,
-     "hi": 0.4966,
-     "se_log_hazard": 0.089
+     "p": 0.4412,
+     "lo": 0.388,
+     "hi": 0.4944,
+     "se_log_hazard": 0.0895
     }
    },
    "mc_se": {
-    "first5": 0.00147,
+    "first5": 0.00148,
     "first10": 0.00157
    },
    "first_goal_hist": [
-    0.0587,
-    0.0698,
-    0.0633,
-    0.0642,
-    0.061,
-    0.0544,
-    0.0517,
-    0.0484,
-    0.0433,
-    0.0401
+    0.0599,
+    0.071,
+    0.0641,
+    0.0645,
+    0.0611,
+    0.0558,
+    0.0516,
+    0.0487,
+    0.0438,
+    0.0402
    ],
    "p1": {
-    "home": 0.3477,
-    "tie": 0.34,
-    "away": 0.3124,
+    "home": 0.3543,
+    "tie": 0.3384,
+    "away": 0.3073,
     "total_dist": [
-     0.1837,
-     0.3105,
-     0.2615,
-     0.2443
+     0.1814,
+     0.3093,
+     0.2649,
+     0.2444
     ],
-    "mean_total": 1.699
+    "mean_total": 1.706
    },
    "projected": {
-    "home": 3.06,
-    "away": 2.87,
+    "home": 3.11,
+    "away": 2.85,
     "median": [
      3,
      3
@@ -8846,9 +8846,9 @@
     "home": {
      "name": "Ilya Sorokin",
      "id": 8478009,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (23 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.9095,
      "sv_shrunk": 0.9007,
      "sv_last5": 0.9078,
@@ -8859,19 +8859,19 @@
      "gsax_per_60": 0.45
     },
     "away": {
-     "name": "Dylan Garand",
-     "id": 8482193,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (19 starts this season)",
-     "sv_raw": 0.9063,
-     "sv_shrunk": 0.897,
-     "sv_last5": 0.8828,
-     "e10_sv_raw": 0.8911,
-     "starts_cur": 19,
-     "shots_weighted": 584,
-     "xg_ratio": 0.983,
-     "gsax_per_60": 0.16
+     "name": "Joonas Korpisalo",
+     "id": 8476914,
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
+     "sv_raw": 0.8967,
+     "sv_shrunk": 0.8955,
+     "sv_last5": 0.8636,
+     "e10_sv_raw": 0.8934,
+     "starts_cur": 10,
+     "shots_weighted": 924,
+     "xg_ratio": 1.002,
+     "gsax_per_60": -0.01
     }
    },
    "sides": {
@@ -9014,27 +9014,27 @@
       "opp_def_shot_early": 1.029,
       "opp_def_shot_full": 1.0225,
       "finish": 0.9351,
-      "opp_goalie": 0.9877,
-      "opp_goalie_sv_shrunk": 0.897,
+      "opp_goalie": 1.0017,
+      "opp_goalie_sv_shrunk": 0.8955,
       "context_total": 1.0,
       "early_context_total": 1.0
      },
      "context_detail": {},
      "early_context_detail": {},
      "faces_goalie": {
-      "name": "Dylan Garand",
-      "id": 8482193,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (19 starts this season)",
-      "sv_raw": 0.9063,
-      "sv_shrunk": 0.897,
-      "sv_last5": 0.8828,
-      "e10_sv_raw": 0.8911,
-      "starts_cur": 19,
-      "shots_weighted": 584,
-      "xg_ratio": 0.983,
-      "gsax_per_60": 0.16
+      "name": "Joonas Korpisalo",
+      "id": 8476914,
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
+      "sv_raw": 0.8967,
+      "sv_shrunk": 0.8955,
+      "sv_last5": 0.8636,
+      "e10_sv_raw": 0.8934,
+      "starts_cur": 10,
+      "shots_weighted": 924,
+      "xg_ratio": 1.002,
+      "gsax_per_60": -0.01
      },
      "labels": {
       "team_profile": {
@@ -9043,7 +9043,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (584 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (924 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -9051,16 +9051,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03194,
-      0.0403,
-      0.0403,
-      0.04402,
-      0.04402,
-      0.0449,
-      0.0449,
-      0.0449,
-      0.0449,
-      0.0449
+      0.03239,
+      0.04087,
+      0.04087,
+      0.04464,
+      0.04464,
+      0.04554,
+      0.04554,
+      0.04554,
+      0.04554,
+      0.04554
      ]
     },
     "away": {
@@ -9215,9 +9215,9 @@
      "faces_goalie": {
       "name": "Ilya Sorokin",
       "id": 8478009,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (23 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.9095,
       "sv_shrunk": 0.9007,
       "sv_last5": 0.9078,
@@ -9234,7 +9234,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1905 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1905 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -9656,18 +9656,18 @@
       ]
      },
      "away": {
-      "starts_on_record": 22,
-      "last_start": "2026-12-16",
-      "days_since_last_start": 4,
+      "starts_on_record": 62,
+      "last_start": "2026-12-15",
+      "days_since_last_start": 5,
       "started_last_night": false,
-      "shots_faced_last_start": 29,
-      "goals_against_last_start": 3,
-      "consecutive_team_starts": 1,
-      "starts_last_7_days": 2,
+      "shots_faced_last_start": 21,
+      "goals_against_last_start": 2,
+      "consecutive_team_starts": 0,
+      "starts_last_7_days": 1,
       "shots_faced_last_3": [
-       43,
-       22,
-       29
+       30,
+       31,
+       21
       ]
      }
     },
@@ -10011,8 +10011,8 @@
      }
     }
    },
-   "rank_u05_first5": 3,
-   "rank_u05_first10": 3
+   "rank_u05_first5": 4,
+   "rank_u05_first10": 4
   },
   {
    "game_id": 2026020583,
@@ -10023,102 +10023,102 @@
    "time_et": "7:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "ANA goalie projected",
-    "EDM goalie projected"
+    "ANA goalie unconfirmed",
+    "EDM goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6483,
-     "fair": 1.542
+     "p": 0.6502,
+     "fair": 1.538
     },
     "o05_first5": {
-     "p": 0.3517,
-     "fair": 2.843
+     "p": 0.3498,
+     "fair": 2.859
     },
     "u05_first10": {
-     "p": 0.3994,
-     "fair": 2.504
+     "p": 0.4019,
+     "fair": 2.488
     },
     "o05_first10": {
-     "p": 0.6006,
-     "fair": 1.665
+     "p": 0.5981,
+     "fair": 1.672
     },
     "p1_minus05": {
      "pick": "EDM",
-     "p": 0.3685,
-     "fair": 2.713
+     "p": 0.3611,
+     "fair": 2.769
     },
     "p1_plus05": {
      "pick": "EDM",
-     "p": 0.6881,
-     "fair": 1.453
+     "p": 0.6836,
+     "fair": 1.463
     },
     "p1_ml": {
      "pick": "EDM",
-     "p": 0.3685,
-     "fair": 2.713,
-     "home": 0.3685,
-     "tie": 0.3196,
-     "away": 0.3119
+     "p": 0.3611,
+     "fair": 2.769,
+     "home": 0.3611,
+     "tie": 0.3225,
+     "away": 0.3164
     },
     "fg_ml": {
      "pick": "EDM",
-     "p": 0.5284,
-     "fair": 1.893,
-     "home": 0.5284,
-     "away": 0.4716,
-     "home_reg": 0.4415,
-     "away_reg": 0.3892,
-     "reg_tie": 0.1694
+     "p": 0.5182,
+     "fair": 1.93,
+     "home": 0.5182,
+     "away": 0.4818,
+     "home_reg": 0.4319,
+     "away_reg": 0.3996,
+     "reg_tie": 0.1685
     },
     "fg_spread": {
      "pick": "EDM",
      "line": -1.5,
-     "p": 0.3277,
-     "fair": 3.051,
+     "p": 0.3219,
+     "fair": 3.107,
      "plus_pick": "EDM",
-     "plus_p": 0.7175
+     "plus_p": 0.7098
     },
     "fg_total": {
-     "mean": 6.499,
-     "over55": 0.6095,
-     "over65": 0.4954
+     "mean": 6.448,
+     "over55": 0.6004,
+     "over65": 0.4852
     },
     "fg_over45": {
-     "p": 0.8058,
-     "fair": 1.241
+     "p": 0.8009,
+     "fair": 1.249
     },
     "home_over15": {
      "pick": "EDM",
-     "p": 0.8366,
-     "fair": 1.195
+     "p": 0.8273,
+     "fair": 1.209
     },
     "away_over15": {
      "pick": "ANA",
-     "p": 0.8112,
-     "fair": 1.233
+     "p": 0.8106,
+     "fair": 1.234
     },
     "p1_under25": {
-     "p": 0.7106,
-     "fair": 1.407
+     "p": 0.7135,
+     "fair": 1.402
     }
    },
    "analytic": {
-    "u05_first5": 0.6491,
-    "u05_first10": 0.4002
+    "u05_first5": 0.6518,
+    "u05_first10": 0.4037
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6491,
-     "lo": 0.6078,
-     "hi": 0.6904,
-     "se_log_hazard": 0.0894
+     "p": 0.6518,
+     "lo": 0.6114,
+     "hi": 0.6923,
+     "se_log_hazard": 0.0881
     },
     "first10": {
-     "p": 0.4002,
-     "lo": 0.3463,
-     "hi": 0.4541,
-     "se_log_hazard": 0.0894
+     "p": 0.4037,
+     "lo": 0.3506,
+     "hi": 0.4568,
+     "se_log_hazard": 0.0881
     }
    },
    "mc_se": {
@@ -10126,31 +10126,31 @@
     "first10": 0.00155
    },
    "first_goal_hist": [
-    0.0673,
-    0.0777,
-    0.0708,
-    0.0708,
-    0.065,
-    0.0605,
-    0.0545,
-    0.0486,
-    0.0441,
-    0.0412
+    0.0665,
+    0.0787,
+    0.071,
+    0.0691,
+    0.0645,
+    0.0601,
+    0.0541,
+    0.0485,
+    0.0453,
+    0.0404
    ],
    "p1": {
-    "home": 0.3685,
-    "tie": 0.3196,
-    "away": 0.3119,
+    "home": 0.3611,
+    "tie": 0.3225,
+    "away": 0.3164,
     "total_dist": [
-     0.1517,
-     0.2864,
-     0.2725,
-     0.2894
+     0.1533,
+     0.2901,
+     0.27,
+     0.2865
     ],
-    "mean_total": 1.88
+    "mean_total": 1.869
    },
    "projected": {
-    "home": 3.34,
+    "home": 3.28,
     "away": 3.16,
     "median": [
      3,
@@ -10161,9 +10161,9 @@
     "home": {
      "name": "Devon Levi",
      "id": 8482221,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (22 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.8981,
      "sv_shrunk": 0.8957,
      "sv_last5": 0.9286,
@@ -10174,19 +10174,19 @@
      "gsax_per_60": 0.08
     },
     "away": {
-     "name": "Lukas Dostal",
-     "id": 8480843,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (17 starts this season)",
-     "sv_raw": 0.8816,
-     "sv_shrunk": 0.8904,
-     "sv_last5": 0.8182,
-     "e10_sv_raw": 0.8997,
-     "starts_cur": 17,
-     "shots_weighted": 1621,
-     "xg_ratio": 1.035,
-     "gsax_per_60": -0.18
+     "name": "Ville Husso",
+     "id": 8478024,
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
+     "sv_raw": 0.8794,
+     "sv_shrunk": 0.8923,
+     "sv_last5": 0.8868,
+     "e10_sv_raw": 0.9121,
+     "starts_cur": 11,
+     "shots_weighted": 659,
+     "xg_ratio": 1.033,
+     "gsax_per_60": -0.29
     }
    },
    "sides": {
@@ -10329,8 +10329,8 @@
       "opp_def_shot_early": 1.011,
       "opp_def_shot_full": 1.0085,
       "finish": 1.0407,
-      "opp_goalie": 1.0507,
-      "opp_goalie_sv_shrunk": 0.8904,
+      "opp_goalie": 1.0322,
+      "opp_goalie_sv_shrunk": 0.8923,
       "context_total": 0.9192,
       "early_context_total": 1.0
      },
@@ -10340,19 +10340,19 @@
      },
      "early_context_detail": {},
      "faces_goalie": {
-      "name": "Lukas Dostal",
-      "id": 8480843,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (17 starts this season)",
-      "sv_raw": 0.8816,
-      "sv_shrunk": 0.8904,
-      "sv_last5": 0.8182,
-      "e10_sv_raw": 0.8997,
-      "starts_cur": 17,
-      "shots_weighted": 1621,
-      "xg_ratio": 1.035,
-      "gsax_per_60": -0.18
+      "name": "Ville Husso",
+      "id": 8478024,
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
+      "sv_raw": 0.8794,
+      "sv_shrunk": 0.8923,
+      "sv_last5": 0.8868,
+      "e10_sv_raw": 0.9121,
+      "starts_cur": 11,
+      "shots_weighted": 659,
+      "xg_ratio": 1.033,
+      "gsax_per_60": -0.29
      },
      "labels": {
       "team_profile": {
@@ -10361,7 +10361,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1621 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (659 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -10369,16 +10369,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.03759,
-      0.04743,
-      0.04743,
-      0.05181,
-      0.05181,
-      0.05285,
-      0.05285,
-      0.05285,
-      0.05285,
-      0.05285
+      0.03694,
+      0.0466,
+      0.0466,
+      0.0509,
+      0.0509,
+      0.05192,
+      0.05192,
+      0.05192,
+      0.05192,
+      0.05192
      ]
     },
     "away": {
@@ -10533,9 +10533,9 @@
      "faces_goalie": {
       "name": "Devon Levi",
       "id": 8482221,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (22 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.8981,
       "sv_shrunk": 0.8957,
       "sv_last5": 0.9286,
@@ -10552,7 +10552,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (620 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (620 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -10974,18 +10974,18 @@
       ]
      },
      "away": {
-      "starts_on_record": 121,
-      "last_start": "2026-12-08",
-      "days_since_last_start": 12,
+      "starts_on_record": 41,
+      "last_start": "2026-12-16",
+      "days_since_last_start": 4,
       "started_last_night": false,
-      "shots_faced_last_start": 17,
-      "goals_against_last_start": 5,
-      "consecutive_team_starts": 0,
-      "starts_last_7_days": 0,
+      "shots_faced_last_start": 19,
+      "goals_against_last_start": 2,
+      "consecutive_team_starts": 4,
+      "starts_last_7_days": 2,
       "shots_faced_last_3": [
-       16,
-       24,
-       17
+       30,
+       23,
+       19
       ]
      }
     },
@@ -11298,7 +11298,7 @@
     }
    },
    "rank_u05_first5": 8,
-   "rank_u05_first10": 9
+   "rank_u05_first10": 8
   },
   {
    "game_id": 2026020584,
@@ -11309,102 +11309,102 @@
    "time_et": "8:00 PM ET",
    "tier": "B",
    "tier_reasons": [
-    "SEA goalie projected",
-    "COL goalie projected"
+    "SEA goalie unconfirmed",
+    "COL goalie unconfirmed"
    ],
    "markets": {
     "u05_first5": {
-     "p": 0.6462,
-     "fair": 1.548
+     "p": 0.6486,
+     "fair": 1.542
     },
     "o05_first5": {
-     "p": 0.3538,
-     "fair": 2.826
+     "p": 0.3514,
+     "fair": 2.846
     },
     "u05_first10": {
-     "p": 0.3999,
-     "fair": 2.5
+     "p": 0.3982,
+     "fair": 2.511
     },
     "o05_first10": {
-     "p": 0.6001,
-     "fair": 1.666
+     "p": 0.6018,
+     "fair": 1.662
     },
     "p1_minus05": {
      "pick": "COL",
-     "p": 0.4282,
-     "fair": 2.335
+     "p": 0.4284,
+     "fair": 2.334
     },
     "p1_plus05": {
      "pick": "COL",
-     "p": 0.7404,
-     "fair": 1.351
+     "p": 0.738,
+     "fair": 1.355
     },
     "p1_ml": {
      "pick": "COL",
-     "p": 0.4282,
-     "fair": 2.335,
-     "home": 0.4282,
-     "tie": 0.3122,
-     "away": 0.2596
+     "p": 0.4284,
+     "fair": 2.334,
+     "home": 0.4284,
+     "tie": 0.3095,
+     "away": 0.262
     },
     "fg_ml": {
      "pick": "COL",
-     "p": 0.6641,
-     "fair": 1.506,
-     "home": 0.6641,
-     "away": 0.3359,
-     "home_reg": 0.5783,
-     "away_reg": 0.2669,
-     "reg_tie": 0.1548
+     "p": 0.6686,
+     "fair": 1.496,
+     "home": 0.6686,
+     "away": 0.3314,
+     "home_reg": 0.5821,
+     "away_reg": 0.2621,
+     "reg_tie": 0.1557
     },
     "fg_spread": {
      "pick": "COL",
      "line": -1.5,
-     "p": 0.4598,
-     "fair": 2.175,
+     "p": 0.4614,
+     "fair": 2.167,
      "plus_pick": "COL",
-     "plus_p": 0.8192
+     "plus_p": 0.8216
     },
     "fg_total": {
-     "mean": 6.601,
-     "over55": 0.6272,
-     "over65": 0.5101
+     "mean": 6.596,
+     "over55": 0.6276,
+     "over65": 0.5099
     },
     "fg_over45": {
-     "p": 0.8155,
-     "fair": 1.226
+     "p": 0.8169,
+     "fair": 1.224
     },
     "home_over15": {
      "pick": "COL",
-     "p": 0.892,
+     "p": 0.8918,
      "fair": 1.121
     },
     "away_over15": {
      "pick": "SEA",
-     "p": 0.7449,
-     "fair": 1.342
+     "p": 0.7443,
+     "fair": 1.344
     },
     "p1_under25": {
-     "p": 0.6952,
+     "p": 0.6949,
      "fair": 1.439
     }
    },
    "analytic": {
-    "u05_first5": 0.6475,
-    "u05_first10": 0.3981
+    "u05_first5": 0.6478,
+    "u05_first10": 0.3984
    },
    "uncertainty": {
     "first5": {
-     "p": 0.6475,
-     "lo": 0.6064,
-     "hi": 0.6886,
-     "se_log_hazard": 0.0888
+     "p": 0.6478,
+     "lo": 0.6069,
+     "hi": 0.6887,
+     "se_log_hazard": 0.0884
     },
     "first10": {
-     "p": 0.3981,
-     "lo": 0.3445,
-     "hi": 0.4516,
-     "se_log_hazard": 0.0888
+     "p": 0.3984,
+     "lo": 0.3451,
+     "hi": 0.4518,
+     "se_log_hazard": 0.0884
     }
    },
    "mc_se": {
@@ -11412,32 +11412,32 @@
     "first10": 0.00155
    },
    "first_goal_hist": [
-    0.0674,
-    0.0777,
-    0.0726,
-    0.071,
-    0.065,
-    0.0584,
-    0.0551,
-    0.0482,
-    0.0442,
-    0.0404
+    0.0659,
+    0.0778,
+    0.0725,
+    0.0706,
+    0.0645,
+    0.0615,
+    0.0545,
+    0.0487,
+    0.0445,
+    0.0412
    ],
    "p1": {
-    "home": 0.4282,
-    "tie": 0.3122,
-    "away": 0.2596,
+    "home": 0.4284,
+    "tie": 0.3095,
+    "away": 0.262,
     "total_dist": [
-     0.147,
-     0.2778,
-     0.2703,
-     0.3048
+     0.1436,
+     0.2792,
+     0.2721,
+     0.3051
     ],
-    "mean_total": 1.93
+    "mean_total": 1.935
    },
    "projected": {
-    "home": 3.84,
-    "away": 2.76,
+    "home": 3.85,
+    "away": 2.74,
     "median": [
      4,
      3
@@ -11445,26 +11445,26 @@
    },
    "goalies": {
     "home": {
-     "name": "Mackenzie Blackwood",
-     "id": 8478406,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (19 starts this season)",
-     "sv_raw": 0.908,
-     "sv_shrunk": 0.8992,
-     "sv_last5": 0.9213,
+     "name": "Scott Wedgewood",
+     "id": 8475809,
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
+     "sv_raw": 0.9123,
+     "sv_shrunk": 0.8995,
+     "sv_last5": 0.9328,
      "e10_sv_raw": 0.9017,
-     "starts_cur": 19,
-     "shots_weighted": 1403,
+     "starts_cur": 11,
+     "shots_weighted": 1011,
      "xg_ratio": 0.961,
-     "gsax_per_60": 0.23
+     "gsax_per_60": 0.28
     },
     "away": {
      "name": "Joey Daccord",
      "id": 8478916,
-     "status": "projected",
-     "source": "usage-heuristic",
-     "note": "most-used goalie (15 starts this season)",
+     "status": "unconfirmed",
+     "source": "dailyfaceoff",
+     "note": "Unconfirmed on DailyFaceoff",
      "sv_raw": 0.8934,
      "sv_shrunk": 0.8946,
      "sv_last5": 0.8603,
@@ -11629,9 +11629,9 @@
      "faces_goalie": {
       "name": "Joey Daccord",
       "id": 8478916,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (15 starts this season)",
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
       "sv_raw": 0.8934,
       "sv_shrunk": 0.8946,
       "sv_last5": 0.8603,
@@ -11648,7 +11648,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1530 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1530 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -11807,27 +11807,27 @@
       "opp_def_shot_early": 0.9716,
       "opp_def_shot_full": 0.9663,
       "finish": 1.0343,
-      "opp_goalie": 0.966,
-      "opp_goalie_sv_shrunk": 0.8992,
+      "opp_goalie": 0.9637,
+      "opp_goalie_sv_shrunk": 0.8995,
       "context_total": 1.0,
       "early_context_total": 1.0
      },
      "context_detail": {},
      "early_context_detail": {},
      "faces_goalie": {
-      "name": "Mackenzie Blackwood",
-      "id": 8478406,
-      "status": "projected",
-      "source": "usage-heuristic",
-      "note": "most-used goalie (19 starts this season)",
-      "sv_raw": 0.908,
-      "sv_shrunk": 0.8992,
-      "sv_last5": 0.9213,
+      "name": "Scott Wedgewood",
+      "id": 8475809,
+      "status": "unconfirmed",
+      "source": "dailyfaceoff",
+      "note": "Unconfirmed on DailyFaceoff",
+      "sv_raw": 0.9123,
+      "sv_shrunk": 0.8995,
+      "sv_last5": 0.9328,
       "e10_sv_raw": 0.9017,
-      "starts_cur": 19,
-      "shots_weighted": 1403,
+      "starts_cur": 11,
+      "shots_weighted": 1011,
       "xg_ratio": 0.961,
-      "gsax_per_60": 0.23
+      "gsax_per_60": 0.28
      },
      "labels": {
       "team_profile": {
@@ -11836,7 +11836,7 @@
       },
       "opp_goalie": {
        "label": "partial",
-       "note": "starter projected (1403 shots of data); re-check before the puck drops"
+       "note": "starter unconfirmed (1011 shots of data); re-check before the puck drops"
       },
       "rest_travel": {
        "label": "measured",
@@ -11844,16 +11844,16 @@
       }
      },
      "lambda_first_10_per_min": [
-      0.0293,
-      0.03697,
-      0.03697,
-      0.04039,
-      0.04039,
-      0.04119,
-      0.04119,
-      0.04119,
-      0.04119,
-      0.04119
+      0.02923,
+      0.03688,
+      0.03688,
+      0.04029,
+      0.04029,
+      0.0411,
+      0.0411,
+      0.0411,
+      0.0411,
+      0.0411
      ]
     }
    },
@@ -12243,18 +12243,18 @@
     },
     "goalie_workload": {
      "home": {
-      "starts_on_record": 108,
-      "last_start": "2026-12-01",
-      "days_since_last_start": 19,
+      "starts_on_record": 76,
+      "last_start": "2026-12-14",
+      "days_since_last_start": 6,
       "started_last_night": false,
-      "shots_faced_last_start": 23,
-      "goals_against_last_start": 3,
+      "shots_faced_last_start": 16,
+      "goals_against_last_start": 2,
       "consecutive_team_starts": 0,
-      "starts_last_7_days": 0,
+      "starts_last_7_days": 1,
       "shots_faced_last_3": [
-       28,
-       22,
-       23
+       31,
+       17,
+       16
       ]
      },
      "away": {
@@ -12574,7 +12574,7 @@
     }
    },
    "rank_u05_first5": 9,
-   "rank_u05_first10": 8
+   "rank_u05_first10": 9
   }
  ],
  "research": {
@@ -13039,163 +13039,163 @@
   }
  },
  "changes": {
-  "since": "2026-12-18 14:06 UTC",
+  "since": "2026-12-18 16:00 UTC",
   "items": [
    {
     "game_id": 2026020576,
     "game": "PHI @ BOS",
     "kind": "status",
-    "text": "BOS Jeremy Swayman now projected, was unconfirmed"
+    "text": "BOS Jeremy Swayman now unconfirmed, was projected"
    },
    {
     "game_id": 2026020576,
     "game": "PHI @ BOS",
     "kind": "status",
-    "text": "PHI Joseph Woll now projected, was unconfirmed"
+    "text": "PHI Joseph Woll now unconfirmed, was projected"
    },
    {
     "game_id": 2026020577,
     "game": "OTT @ CHI",
     "kind": "status",
-    "text": "CHI Spencer Knight now projected, was unconfirmed"
+    "text": "CHI Spencer Knight now unconfirmed, was projected"
    },
    {
     "game_id": 2026020577,
     "game": "OTT @ CHI",
     "kind": "status",
-    "text": "OTT Linus Ullmark now projected, was unconfirmed"
+    "text": "OTT Linus Ullmark now unconfirmed, was projected"
    },
    {
     "game_id": 2026020578,
     "game": "TBL @ DET",
     "kind": "goalie",
-    "text": "DET goalie now John Gibson (projected), was Daniil Tarasov (unconfirmed)"
+    "text": "DET goalie now Daniil Tarasov (unconfirmed), was John Gibson (projected)"
    },
    {
     "game_id": 2026020578,
     "game": "TBL @ DET",
     "kind": "goalie",
-    "text": "TBL goalie now Andrei Vasilevskiy (projected), was Dennis Hildeby (unconfirmed)"
+    "text": "TBL goalie now Dennis Hildeby (unconfirmed), was Andrei Vasilevskiy (projected)"
    },
    {
     "game_id": 2026020578,
     "game": "TBL @ DET",
     "kind": "move",
-    "text": "FG moneyline TBL 50.7% to 52.4%",
-    "delta": 0.0173,
+    "text": "FG moneyline DET 52.4% to 50.3%",
+    "delta": -0.021,
     "market": "fg_ml"
    },
    {
     "game_id": 2026020578,
     "game": "TBL @ DET",
     "kind": "move",
-    "text": "over 4.5 75.4% to 74.1%",
-    "delta": -0.0137,
+    "text": "over 4.5 74.1% to 75.7%",
+    "delta": 0.0159,
     "market": "fg_over45"
    },
    {
     "game_id": 2026020578,
     "game": "TBL @ DET",
     "kind": "move",
-    "text": "home over 1.5 79.6% to 77.4%",
-    "delta": -0.0215,
+    "text": "home over 1.5 77.4% to 79.7%",
+    "delta": 0.0222,
     "market": "home_over15"
    },
    {
     "game_id": 2026020579,
     "game": "LAK @ BUF",
     "kind": "goalie",
-    "text": "BUF goalie now Ukko-Pekka Luukkonen (projected), was Colten Ellis (unconfirmed)"
+    "text": "BUF goalie now Colten Ellis (unconfirmed), was Ukko-Pekka Luukkonen (projected)"
    },
    {
     "game_id": 2026020579,
     "game": "LAK @ BUF",
     "kind": "status",
-    "text": "LAK Darcy Kuemper now projected, was unconfirmed"
+    "text": "LAK Darcy Kuemper now unconfirmed, was projected"
    },
    {
     "game_id": 2026020580,
     "game": "DAL @ WPG",
     "kind": "status",
-    "text": "WPG Stuart Skinner now projected, was unconfirmed"
+    "text": "WPG Stuart Skinner now unconfirmed, was projected"
    },
    {
     "game_id": 2026020580,
     "game": "DAL @ WPG",
     "kind": "status",
-    "text": "DAL Jake Oettinger now projected, was unconfirmed"
+    "text": "DAL Jake Oettinger now unconfirmed, was projected"
    },
    {
     "game_id": 2026020581,
     "game": "NSH @ NJD",
     "kind": "status",
-    "text": "NJD Connor Hellebuyck now projected, was unconfirmed"
+    "text": "NJD Connor Hellebuyck now unconfirmed, was projected"
    },
    {
     "game_id": 2026020581,
     "game": "NSH @ NJD",
     "kind": "goalie",
-    "text": "NSH goalie now Juuse Saros (projected), was Justus Annunen (unconfirmed)"
+    "text": "NSH goalie now Justus Annunen (unconfirmed), was Juuse Saros (projected)"
    },
    {
     "game_id": 2026020581,
     "game": "NSH @ NJD",
     "kind": "move",
-    "text": "FG moneyline NJD 55.8% to 54.3%",
-    "delta": -0.0152,
+    "text": "FG moneyline NJD 54.3% to 56.0%",
+    "delta": 0.0169,
     "market": "fg_ml"
    },
    {
     "game_id": 2026020581,
     "game": "NSH @ NJD",
     "kind": "move",
-    "text": "over 4.5 76.5% to 75.4%",
-    "delta": -0.0105,
-    "market": "fg_over45"
-   },
-   {
-    "game_id": 2026020581,
-    "game": "NSH @ NJD",
-    "kind": "move",
-    "text": "home over 1.5 82.5% to 81.3%",
-    "delta": -0.0114,
+    "text": "home over 1.5 81.3% to 82.6%",
+    "delta": 0.0132,
     "market": "home_over15"
    },
    {
     "game_id": 2026020582,
     "game": "NYR @ NYI",
     "kind": "status",
-    "text": "NYI Ilya Sorokin now projected, was unconfirmed"
+    "text": "NYI Ilya Sorokin now unconfirmed, was projected"
    },
    {
     "game_id": 2026020582,
     "game": "NYR @ NYI",
     "kind": "goalie",
-    "text": "NYR goalie now Dylan Garand (projected), was Joonas Korpisalo (unconfirmed)"
+    "text": "NYR goalie now Joonas Korpisalo (unconfirmed), was Dylan Garand (projected)"
    },
    {
     "game_id": 2026020583,
     "game": "ANA @ EDM",
     "kind": "status",
-    "text": "EDM Devon Levi now projected, was unconfirmed"
+    "text": "EDM Devon Levi now unconfirmed, was projected"
    },
    {
     "game_id": 2026020583,
     "game": "ANA @ EDM",
     "kind": "goalie",
-    "text": "ANA goalie now Lukas Dostal (projected), was Ville Husso (unconfirmed)"
+    "text": "ANA goalie now Ville Husso (unconfirmed), was Lukas Dostal (projected)"
+   },
+   {
+    "game_id": 2026020583,
+    "game": "ANA @ EDM",
+    "kind": "move",
+    "text": "FG moneyline EDM 52.8% to 51.8%",
+    "delta": -0.0102,
+    "market": "fg_ml"
    },
    {
     "game_id": 2026020584,
     "game": "SEA @ COL",
     "kind": "goalie",
-    "text": "COL goalie now Mackenzie Blackwood (projected), was Scott Wedgewood (unconfirmed)"
+    "text": "COL goalie now Scott Wedgewood (unconfirmed), was Mackenzie Blackwood (projected)"
    },
    {
     "game_id": 2026020584,
     "game": "SEA @ COL",
     "kind": "status",
-    "text": "SEA Joey Daccord now projected, was unconfirmed"
+    "text": "SEA Joey Daccord now unconfirmed, was projected"
    }
   ],
   "first_build": false,
