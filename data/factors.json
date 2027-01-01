@@ -1,9 +1,9 @@
 {
- "evaluated": "2026-12-01",
+ "evaluated": "2027-01-01",
  "seasons": [
-  "20232024",
   "20242025",
-  "20252026"
+  "20252026",
+  "20262027"
  ],
  "switches": {
   "use_context_early": false,
@@ -13,21 +13,6 @@
  "detail": {
   "use_context_early": {
    "seasons": {
-    "20232024": {
-     "on": 0.64065,
-     "off": 0.64049,
-     "on10": 0.67907,
-     "off10": 0.67923,
-     "markets_on": {
-      "first5": 0.64065,
-      "first10": 0.67907
-     },
-     "markets_off": {
-      "first5": 0.64049,
-      "first10": 0.67923
-     },
-     "score": 7e-06
-    },
     "20242025": {
      "on": 0.63151,
      "off": 0.63109,
@@ -57,12 +42,27 @@
       "first10": 0.67828
      },
      "score": 0.000172
+    },
+    "20262027": {
+     "on": 0.65316,
+     "off": 0.65315,
+     "on10": 0.67149,
+     "off10": 0.67126,
+     "markets_on": {
+      "first5": 0.65316,
+      "first10": 0.67149
+     },
+     "markets_off": {
+      "first5": 0.65315,
+      "first10": 0.67126
+     },
+     "score": 0.000179
     }
    },
    "seasons_helped": 0,
-   "mean_score": 0.000239,
-   "mean_logloss_on": 0.63885,
-   "mean_logloss_off": 0.63864,
+   "mean_score": 0.000296,
+   "mean_logloss_on": 0.64302,
+   "mean_logloss_off": 0.64286,
    "judged_on": [
     "first5",
     "first10"
@@ -72,21 +72,6 @@
   },
   "use_mutual_fatigue": {
    "seasons": {
-    "20232024": {
-     "on": 0.64049,
-     "off": 0.64032,
-     "on10": 0.67923,
-     "off10": 0.67927,
-     "markets_on": {
-      "first5": 0.64049,
-      "first10": 0.67923
-     },
-     "markets_off": {
-      "first5": 0.64032,
-      "first10": 0.67927
-     },
-     "score": 0.000103
-    },
     "20242025": {
      "on": 0.63109,
      "off": 0.63114,
@@ -116,12 +101,27 @@
       "first10": 0.67831
      },
      "score": -0.000511
+    },
+    "20262027": {
+     "on": 0.65315,
+     "off": 0.65306,
+     "on10": 0.67126,
+     "off10": 0.67077,
+     "markets_on": {
+      "first5": 0.65315,
+      "first10": 0.67126
+     },
+     "markets_off": {
+      "first5": 0.65306,
+      "first10": 0.67077
+     },
+     "score": 0.000434
     }
    },
    "seasons_helped": 2,
-   "mean_score": -0.000152,
-   "mean_logloss_on": 0.63864,
-   "mean_logloss_off": 0.63881,
+   "mean_score": -4.1e-05,
+   "mean_logloss_on": 0.64286,
+   "mean_logloss_off": 0.64305,
    "judged_on": [
     "first5",
     "first10"
@@ -131,39 +131,6 @@
   },
   "use_xg": {
    "seasons": {
-    "20232024": {
-     "on": 0.64047,
-     "off": 0.64049,
-     "on10": 0.679,
-     "off10": 0.67923,
-     "markets_on": {
-      "first5": 0.64047,
-      "first10": 0.679,
-      "fg_ml_home": 0.66464,
-      "fg_home_minus15": 0.6211,
-      "fg_away_minus15": 0.5754,
-      "fg_over45": 0.51515,
-      "home_over15": 0.45165,
-      "away_over15": 0.50556,
-      "p1_under25": 0.57994,
-      "p1_away_win": 0.62184,
-      "p1_home_win": 0.63886
-     },
-     "markets_off": {
-      "first5": 0.64049,
-      "first10": 0.67923,
-      "fg_ml_home": 0.66492,
-      "fg_home_minus15": 0.62081,
-      "fg_away_minus15": 0.57548,
-      "fg_over45": 0.51491,
-      "home_over15": 0.45213,
-      "away_over15": 0.50603,
-      "p1_under25": 0.57983,
-      "p1_away_win": 0.62173,
-      "p1_home_win": 0.63892
-     },
-     "score": -0.000156
-    },
     "20242025": {
      "on": 0.63103,
      "off": 0.63109,
@@ -229,12 +196,45 @@
       "p1_home_win": 0.63612
      },
      "score": 0.000357
+    },
+    "20262027": {
+     "on": 0.65358,
+     "off": 0.65315,
+     "on10": 0.67149,
+     "off10": 0.67126,
+     "markets_on": {
+      "first5": 0.65358,
+      "first10": 0.67149,
+      "fg_ml_home": 0.67179,
+      "fg_home_minus15": 0.59485,
+      "fg_away_minus15": 0.57418,
+      "fg_over45": 0.48368,
+      "home_over15": 0.44121,
+      "away_over15": 0.47738,
+      "p1_under25": 0.59917,
+      "p1_away_win": 0.61943,
+      "p1_home_win": 0.64084
+     },
+     "markets_off": {
+      "first5": 0.65315,
+      "first10": 0.67126,
+      "fg_ml_home": 0.67177,
+      "fg_home_minus15": 0.59461,
+      "fg_away_minus15": 0.57426,
+      "fg_over45": 0.48399,
+      "home_over15": 0.44096,
+      "away_over15": 0.47699,
+      "p1_under25": 0.59907,
+      "p1_away_win": 0.61934,
+      "p1_home_win": 0.64034
+     },
+     "score": 0.000285
     }
    },
-   "seasons_helped": 2,
-   "mean_score": -4e-05,
-   "mean_logloss_on": 0.63861,
-   "mean_logloss_off": 0.63864,
+   "seasons_helped": 1,
+   "mean_score": 0.000107,
+   "mean_logloss_on": 0.64298,
+   "mean_logloss_off": 0.64286,
    "judged_on": [
     "first5",
     "first10",
@@ -249,7 +249,7 @@
     "p1_home_win"
    ],
    "keep": false,
-   "verdict": "not enough gain to switch on"
+   "verdict": "stays off"
   }
  }
 }

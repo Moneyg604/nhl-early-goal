@@ -448,3 +448,150 @@ Full game: mean expected regulation goals 5.676 vs actual 6.005
 
 Break-even hit rate by price: price 1.20 -> 0.833, price 1.25 -> 0.800, price 1.30 -> 0.769, price 1.35 -> 0.741, price 1.40 -> 0.714, price 1.50 -> 0.667, price 1.80 -> 0.556, price 2.00 -> 0.500
 saved as the validation panel source: /home/runner/work/nhl-early-goal/nhl-early-goal/data/backtest_latest.json (3 seasons)
+Loading 20222023 ...
+  20222023: 1312 final games from sportsdataverse (through 2023-04-14)
+Loading 20232024 ...
+  20232024: 1312 final games from sportsdataverse (through 2024-04-18)
+Loading 20242025 ...
+  20242025: 1312 final games from sportsdataverse (through 2025-04-17)
+Loading 20252026 ...
+  20252026: 1312 final games from sportsdataverse (through 2026-04-16)
+Loading 20262027 ...
+  20262027: 649 final games from sportsdataverse (through 2026-12-31)
+done; records in /home/runner/work/nhl-early-goal/nhl-early-goal/data
+  xG 20222023: 1312 games
+  xG 20232024: 1312 games
+  xG 20242025: 1312 games
+  xG 20252026: 1312 games
+  xG 20262027: 649 games
+use_context_early: helped in 0 of 3 seasons (mean relative log-loss change +0.030% across 2 markets) -> stays off
+use_mutual_fatigue: helped in 2 of 3 seasons (mean relative log-loss change -0.004% across 2 markets) -> stays on
+use_xg: helped in 1 of 3 seasons (mean relative log-loss change +0.011% across 11 markets) -> stays off
+wrote /home/runner/work/nhl-early-goal/nhl-early-goal/data/factors.json
+revalidating on seasons [20242025, 20252026, 20262027] (649 games played this season)
+
+=== season 20242025: 1312 games, priors [20222023, 20232024] ===
+  backtest through 2024-11-05: 203 games
+  backtest through 2024-12-03: 404 games
+  backtest through 2024-12-31: 600 games
+  backtest through 2025-01-28: 805 games
+  backtest through 2025-03-07: 1001 games
+  backtest through 2025-04-03: 1204 games
+
+Backtest over 1312 games
+
+Under 0.5 goals, first 5:00
+  actual no-goal rate 0.675   mean model prob 0.668
+  Brier   model 0.21959   baseline 0.21964   (better than league constant)
+  LogLoss model 0.63109   baseline 0.63118
+  top-1 pick per slate hit 0.640   top-3 0.661   bottom-1 0.719   over 178 slates
+  top quintile actual 0.676   bottom quintile actual 0.699
+  calibration (bucket: n, predicted, actual)
+    0.60-0.65: n=  38  pred=0.647  actual=0.684
+    0.65-0.70: n=1274  pred=0.669  actual=0.675
+
+Under 0.5 goals, first 10:00
+  actual no-goal rate 0.434   mean model prob 0.432
+  Brier   model 0.24585   baseline 0.24609   (better than league constant)
+  LogLoss model 0.68484   baseline 0.68532
+  top-1 pick per slate hit 0.438   top-3 0.446   bottom-1 0.438   over 178 slates
+  top quintile actual 0.416   bottom quintile actual 0.431
+  calibration (bucket: n, predicted, actual)
+    0.35-0.40: n=   7  pred=0.397  actual=0.571
+    0.40-0.45: n=1209  pred=0.430  actual=0.433
+    0.45-0.50: n=  96  pred=0.455  actual=0.448
+      fg_ml_home: log loss model 0.66395 vs constant 0.68531 (better)  mean 0.539 actual 0.562  top-quintile pred 0.645 actual 0.748  bottom 0.436 / 0.412
+ fg_home_minus15: log loss model 0.63683 vs constant 0.64968 (better)  mean 0.336 actual 0.354  top-quintile pred 0.430 actual 0.469  bottom 0.250 / 0.244
+ fg_away_minus15: log loss model 0.56255 vs constant 0.57691 (better)  mean 0.272 actual 0.264  top-quintile pred 0.355 actual 0.359  bottom 0.193 / 0.126
+       fg_over55: log loss model 0.69197 vs constant 0.69035 (NOT better)  mean 0.557 actual 0.537  top-quintile pred 0.603 actual 0.573  bottom 0.509 / 0.576
+     p1_home_win: log loss model 0.65138 vs constant 0.65239 (better)  mean 0.353 actual 0.358  top-quintile pred 0.406 actual 0.412  bottom 0.301 / 0.313
+     p1_away_win: log loss model 0.61536 vs constant 0.61805 (better)  mean 0.316 actual 0.309  top-quintile pred 0.366 actual 0.370  bottom 0.266 / 0.286
+          p1_tie: log loss model 0.63593 vs constant 0.63634 (better)  mean 0.332 actual 0.333  top-quintile pred 0.343 actual 0.332  bottom 0.321 / 0.301
+
+Full game: mean expected regulation goals 5.739 vs actual 5.874
+
+Break-even hit rate by price: price 1.20 -> 0.833, price 1.25 -> 0.800, price 1.30 -> 0.769, price 1.35 -> 0.741, price 1.40 -> 0.714, price 1.50 -> 0.667, price 1.80 -> 0.556, price 2.00 -> 0.500
+
+=== season 20252026: 1312 games, priors [20232024, 20242025] ===
+  backtest through 2025-11-03: 202 games
+  backtest through 2025-11-29: 401 games
+  backtest through 2025-12-27: 600 games
+  backtest through 2026-01-22: 801 games
+  backtest through 2026-03-08: 1006 games
+  backtest through 2026-04-02: 1204 games
+
+Backtest over 1312 games
+
+Under 0.5 goals, first 5:00
+  actual no-goal rate 0.655   mean model prob 0.672
+  Brier   model 0.22600   baseline 0.22625   (better than league constant)
+  LogLoss model 0.64433   baseline 0.64489
+  top-1 pick per slate hit 0.701   top-3 0.663   bottom-1 0.629   over 167 slates
+  top quintile actual 0.676   bottom quintile actual 0.649
+  calibration (bucket: n, predicted, actual)
+    0.60-0.65: n=  19  pred=0.647  actual=0.579
+    0.65-0.70: n=1288  pred=0.672  actual=0.656
+    0.70-0.75: n=   5  pred=0.703  actual=0.600
+
+Under 0.5 goals, first 10:00
+  actual no-goal rate 0.412   mean model prob 0.434
+  Brier   model 0.24260   baseline 0.24253   (NOT better than league constant)
+  LogLoss model 0.67828   baseline 0.67814
+  top-1 pick per slate hit 0.449   top-3 0.421   bottom-1 0.401   over 167 slates
+  top quintile actual 0.454   bottom quintile actual 0.397
+  calibration (bucket: n, predicted, actual)
+    0.35-0.40: n=   5  pred=0.395  actual=0.800
+    0.40-0.45: n=1150  pred=0.431  actual=0.409
+    0.45-0.50: n= 157  pred=0.458  actual=0.427
+      fg_ml_home: log loss model 0.68566 vs constant 0.69217 (better)  mean 0.540 actual 0.522  top-quintile pred 0.627 actual 0.634  bottom 0.454 / 0.462
+ fg_home_minus15: log loss model 0.60405 vs constant 0.61177 (better)  mean 0.334 actual 0.301  top-quintile pred 0.412 actual 0.405  bottom 0.262 / 0.221
+ fg_away_minus15: log loss model 0.57361 vs constant 0.58002 (better)  mean 0.271 actual 0.267  top-quintile pred 0.341 actual 0.344  bottom 0.206 / 0.195
+       fg_over55: log loss model 0.68084 vs constant 0.68240 (better)  mean 0.547 actual 0.573  top-quintile pred 0.590 actual 0.649  bottom 0.505 / 0.527
+     p1_home_win: log loss model 0.63612 vs constant 0.63581 (NOT better)  mean 0.351 actual 0.332  top-quintile pred 0.395 actual 0.324  bottom 0.309 / 0.309
+     p1_away_win: log loss model 0.61874 vs constant 0.62228 (better)  mean 0.314 actual 0.314  top-quintile pred 0.356 actual 0.382  bottom 0.275 / 0.260
+          p1_tie: log loss model 0.65039 vs constant 0.64968 (NOT better)  mean 0.335 actual 0.354  top-quintile pred 0.347 actual 0.355  bottom 0.323 / 0.363
+
+Full game: mean expected regulation goals 5.676 vs actual 6.005
+
+Break-even hit rate by price: price 1.20 -> 0.833, price 1.25 -> 0.800, price 1.30 -> 0.769, price 1.35 -> 0.741, price 1.40 -> 0.714, price 1.50 -> 0.667, price 1.80 -> 0.556, price 2.00 -> 0.500
+
+=== season 20262027: 649 games, priors [20242025, 20252026] ===
+  backtest through 2026-10-28: 202 games
+  backtest through 2026-11-27: 414 games
+  backtest through 2026-12-22: 600 games
+
+Backtest over 649 games
+
+Under 0.5 goals, first 5:00
+  actual no-goal rate 0.642   mean model prob 0.672
+  Brier   model 0.23022   baseline 0.23023   (better than league constant)
+  LogLoss model 0.65315   baseline 0.65317
+  top-1 pick per slate hit 0.685   top-3 0.654   bottom-1 0.607   over 89 slates
+  top quintile actual 0.667   bottom quintile actual 0.643
+  calibration (bucket: n, predicted, actual)
+    0.60-0.65: n=   7  pred=0.647  actual=0.429
+    0.65-0.70: n= 641  pred=0.672  actual=0.644
+    0.70-0.75: n=   1  pred=0.706  actual=1.000
+
+Under 0.5 goals, first 10:00
+  actual no-goal rate 0.390   mean model prob 0.431
+  Brier   model 0.23912   baseline 0.23879   (NOT better than league constant)
+  LogLoss model 0.67126   baseline 0.67059
+  top-1 pick per slate hit 0.461   top-3 0.416   bottom-1 0.405   over 89 slates
+  top quintile actual 0.450   bottom quintile actual 0.372
+  calibration (bucket: n, predicted, actual)
+    0.35-0.40: n=   5  pred=0.397  actual=0.400
+    0.40-0.45: n= 585  pred=0.429  actual=0.386
+    0.45-0.50: n=  59  pred=0.456  actual=0.424
+      fg_ml_home: log loss model 0.67177 vs constant 0.69169 (better)  mean 0.539 actual 0.527  top-quintile pred 0.624 actual 0.705  bottom 0.452 / 0.388
+ fg_home_minus15: log loss model 0.59461 vs constant 0.61126 (better)  mean 0.336 actual 0.300  top-quintile pred 0.412 actual 0.512  bottom 0.262 / 0.163
+ fg_away_minus15: log loss model 0.57426 vs constant 0.59336 (better)  mean 0.271 actual 0.280  top-quintile pred 0.343 actual 0.419  bottom 0.207 / 0.124
+       fg_over55: log loss model 0.67640 vs constant 0.67624 (NOT better)  mean 0.555 actual 0.592  top-quintile pred 0.600 actual 0.605  bottom 0.510 / 0.496
+     p1_home_win: log loss model 0.64034 vs constant 0.64825 (better)  mean 0.352 actual 0.351  top-quintile pred 0.398 actual 0.488  bottom 0.308 / 0.248
+     p1_away_win: log loss model 0.61934 vs constant 0.62372 (better)  mean 0.315 actual 0.316  top-quintile pred 0.359 actual 0.341  bottom 0.275 / 0.194
+          p1_tie: log loss model 0.63694 vs constant 0.63616 (NOT better)  mean 0.333 actual 0.333  top-quintile pred 0.345 actual 0.349  bottom 0.321 / 0.372
+
+Full game: mean expected regulation goals 5.713 vs actual 6.131
+
+Break-even hit rate by price: price 1.20 -> 0.833, price 1.25 -> 0.800, price 1.30 -> 0.769, price 1.35 -> 0.741, price 1.40 -> 0.714, price 1.50 -> 0.667, price 1.80 -> 0.556, price 2.00 -> 0.500
+saved as the validation panel source: /home/runner/work/nhl-early-goal/nhl-early-goal/data/backtest_latest.json (3 seasons)
